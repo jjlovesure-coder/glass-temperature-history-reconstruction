@@ -1,0 +1,2699 @@
+[
+    {
+        "key": "A5WQ3UDR",
+        "version": 14956,
+        "library": {
+            "type": "user",
+            "id": 8591506,
+            "name": "我的文库",
+            "links": {
+                "self": {
+                    "href": "http://localhost:23119/api/users/8591506",
+                    "type": "application/json"
+                },
+                "alternate": {
+                    "href": "https://www.zotero.org/users/8591506",
+                    "type": "text/html"
+                }
+            }
+        },
+        "links": {
+            "self": {
+                "href": "http://localhost:23119/api/users/8591506/items/A5WQ3UDR",
+                "type": "application/json"
+            },
+            "alternate": {
+                "href": "https://www.zotero.org/users/8591506/items/A5WQ3UDR",
+                "type": "text/html"
+            },
+            "attachment": {
+                "href": "http://localhost:23119/api/users/8591506/items/RNDPN2UY",
+                "type": "application/json",
+                "attachmentType": "application/pdf",
+                "attachmentSize": 3578234
+            }
+        },
+        "meta": {
+            "creatorSummary": "Angell",
+            "parsedDate": "1995-03-31",
+            "numChildren": 1
+        },
+        "data": {
+            "key": "A5WQ3UDR",
+            "version": 14956,
+            "itemType": "journalArticle",
+            "title": "Formation of Glasses from Liquids and Biopolymers",
+            "abstractNote": "Glasses can be formed by many routes. In some cases, distinct polyamorphic forms are found. The normal mode of glass formation is cooling of a viscous liquid. Liquid behavior during cooling is classified between \"strong\" and \"fragile,\" and the three canonical characteristics of relaxing liquids are correlated through the fragility. Strong liquids become fragile liquids on compression. In some cases, such conversions occur during cooling by a weak first-order transition. This behavior can be related to the polymorphism in a glass state through a recent simple modification of the van der Waals model for tetrahedrally bonded liquids. The sudden loss of some liquid degrees of freedom through such first-order transitions is suggestive of the polyamorphic transition between native and denatured hydrated proteins, which can be interpreted as single-chain glass-forming polymers plasticized by water and cross-linked by hydrogen bonds. The onset of a sharp change in\n              d\n              〈\n              r\n              2\n              〉/\n              dT\n              (〈\n              r\n              2\n              〉 is the Debye-Waller factor and\n              T\n              is temperature) in proteins, which is controversially indentified with the glass transition in liquids, is shown to be general for glass formers and observable in computer simulations of strong and fragile ionic liquids, where it proves to be close to the experimental glass transition temperature. The latter may originate in strong anharmonicity in modes (\"bosons\"), which permits the system to access multiple minima of its configuration space. These modes, the Kauzmann temperature\n              T\n              K\n              , and the fragility of the liquid, may thus be connected.",
+            "date": "1995-03-31",
+            "language": "en",
+            "libraryCatalog": "DOI.org (Crossref)",
+            "url": "https://www.science.org/doi/10.1126/science.267.5206.1924",
+            "accessDate": "2026-04-24T14:34:53Z",
+            "volume": "267",
+            "pages": "1924-1935",
+            "publicationTitle": "Science",
+            "DOI": "10.1126/science.267.5206.1924",
+            "issue": "5206",
+            "journalAbbreviation": "Science",
+            "ISSN": "0036-8075, 1095-9203",
+            "creators": [
+                {
+                    "firstName": "C. A.",
+                    "lastName": "Angell",
+                    "creatorType": "author"
+                }
+            ],
+            "tags": [
+                {
+                    "tag": "theory"
+                },
+                {
+                    "tag": "fragility"
+                },
+                {
+                    "tag": "strong-fragile"
+                }
+            ],
+            "collections": [
+                "5SF4CELF"
+            ],
+            "relations": {},
+            "dateAdded": "2026-04-24T14:34:53Z",
+            "dateModified": "2026-05-17T05:18:14Z"
+        }
+    },
+    {
+        "key": "FBRHFQXN",
+        "version": 14956,
+        "library": {
+            "type": "user",
+            "id": 8591506,
+            "name": "我的文库",
+            "links": {
+                "self": {
+                    "href": "http://localhost:23119/api/users/8591506",
+                    "type": "application/json"
+                },
+                "alternate": {
+                    "href": "https://www.zotero.org/users/8591506",
+                    "type": "text/html"
+                }
+            }
+        },
+        "links": {
+            "self": {
+                "href": "http://localhost:23119/api/users/8591506/items/FBRHFQXN",
+                "type": "application/json"
+            },
+            "alternate": {
+                "href": "https://www.zotero.org/users/8591506/items/FBRHFQXN",
+                "type": "text/html"
+            },
+            "attachment": {
+                "href": "http://localhost:23119/api/users/8591506/items/JEKQ3MI9",
+                "type": "application/json",
+                "attachmentType": "application/pdf",
+                "attachmentSize": 7882163
+            }
+        },
+        "meta": {
+            "creatorSummary": "Royall 等",
+            "parsedDate": "2018-09-12",
+            "numChildren": 2
+        },
+        "data": {
+            "key": "FBRHFQXN",
+            "version": 14956,
+            "itemType": "journalArticle",
+            "title": "The race to the bottom: approaching the ideal glass?",
+            "abstractNote": "Abstract\n            \n              Key to resolving the scientific challenge of the glass transition is to understand the origin of the massive increase in viscosity of liquids cooled below their melting temperature (avoiding crystallisation). A number of competing and often mutually exclusive theoretical approaches have been advanced to describe this phenomenon. Some posit a\n              bona fide\n              thermodynamic phase to an ‘ideal glass’, an amorphous state with exceptionally low entropy. Other approaches are built around the concept of the glass transition as a primarily dynamic phenomenon. These fundamentally different interpretations give equally good descriptions of the data available, so it is hard to determine which—if any—is correct. Recently however this situation has begun to change. A consensus has emerged that one powerful means to resolve this longstanding question is to approach the putative thermodynamic transition sufficiently closely, and a number of techniques have emerged to meet this challenge. Here we review the results of some of these new techniques and discuss the implications for the existence—or otherwise—of the thermodynamic transition to an ideal glass.",
+            "date": "2018-09-12",
+            "shortTitle": "The race to the bottom",
+            "libraryCatalog": "DOI.org (Crossref)",
+            "url": "https://iopscience.iop.org/article/10.1088/1361-648X/aad10a",
+            "accessDate": "2026-04-27T13:14:22Z",
+            "volume": "30",
+            "pages": "363001",
+            "publicationTitle": "Journal of Physics: Condensed Matter",
+            "DOI": "10.1088/1361-648X/aad10a",
+            "issue": "36",
+            "journalAbbreviation": "J. Phys.: Condens. Matter",
+            "ISSN": "0953-8984, 1361-648X",
+            "creators": [
+                {
+                    "firstName": "C Patrick",
+                    "lastName": "Royall",
+                    "creatorType": "author"
+                },
+                {
+                    "firstName": "Francesco",
+                    "lastName": "Turci",
+                    "creatorType": "author"
+                },
+                {
+                    "firstName": "Soichi",
+                    "lastName": "Tatsumi",
+                    "creatorType": "author"
+                },
+                {
+                    "firstName": "John",
+                    "lastName": "Russo",
+                    "creatorType": "author"
+                },
+                {
+                    "firstName": "Joshua",
+                    "lastName": "Robinson",
+                    "creatorType": "author"
+                }
+            ],
+            "tags": [],
+            "collections": [
+                "5SF4CELF"
+            ],
+            "relations": {},
+            "dateAdded": "2026-04-27T13:14:22Z",
+            "dateModified": "2026-05-17T05:18:14Z"
+        }
+    },
+    {
+        "key": "TCATZ85X",
+        "version": 14956,
+        "library": {
+            "type": "user",
+            "id": 8591506,
+            "name": "我的文库",
+            "links": {
+                "self": {
+                    "href": "http://localhost:23119/api/users/8591506",
+                    "type": "application/json"
+                },
+                "alternate": {
+                    "href": "https://www.zotero.org/users/8591506",
+                    "type": "text/html"
+                }
+            }
+        },
+        "links": {
+            "self": {
+                "href": "http://localhost:23119/api/users/8591506/items/TCATZ85X",
+                "type": "application/json"
+            },
+            "alternate": {
+                "href": "https://www.zotero.org/users/8591506/items/TCATZ85X",
+                "type": "text/html"
+            },
+            "attachment": {
+                "href": "http://localhost:23119/api/users/8591506/items/3ZEQAZJ4",
+                "type": "application/json",
+                "attachmentType": "application/pdf",
+                "attachmentSize": 340517
+            }
+        },
+        "meta": {
+            "creatorSummary": "Wang",
+            "parsedDate": "2018-06",
+            "numChildren": 1
+        },
+        "data": {
+            "key": "TCATZ85X",
+            "version": 14956,
+            "itemType": "journalArticle",
+            "title": "Preamble for the special issue of amorphous materials",
+            "date": "6/2018",
+            "language": "en",
+            "libraryCatalog": "DOI.org (Crossref)",
+            "url": "http://link.springer.com/10.1007/s42243-018-0099-y",
+            "accessDate": "2026-05-12T06:47:44Z",
+            "volume": "25",
+            "pages": "599-599",
+            "publicationTitle": "Journal of Iron and Steel Research International",
+            "DOI": "10.1007/s42243-018-0099-y",
+            "issue": "6",
+            "journalAbbreviation": "J. Iron Steel Res. Int.",
+            "ISSN": "1006-706X, 2210-3988",
+            "creators": [
+                {
+                    "firstName": "Wei-hua",
+                    "lastName": "Wang",
+                    "creatorType": "author"
+                }
+            ],
+            "tags": [],
+            "collections": [
+                "5SF4CELF"
+            ],
+            "relations": {},
+            "dateAdded": "2026-05-12T06:47:44Z",
+            "dateModified": "2026-05-17T05:18:11Z"
+        }
+    },
+    {
+        "key": "3B8LI3SI",
+        "version": 14916,
+        "library": {
+            "type": "user",
+            "id": 8591506,
+            "name": "我的文库",
+            "links": {
+                "self": {
+                    "href": "http://localhost:23119/api/users/8591506",
+                    "type": "application/json"
+                },
+                "alternate": {
+                    "href": "https://www.zotero.org/users/8591506",
+                    "type": "text/html"
+                }
+            }
+        },
+        "links": {
+            "self": {
+                "href": "http://localhost:23119/api/users/8591506/items/3B8LI3SI",
+                "type": "application/json"
+            },
+            "alternate": {
+                "href": "https://www.zotero.org/users/8591506/items/3B8LI3SI",
+                "type": "text/html"
+            },
+            "up": {
+                "href": "http://localhost:23119/api/users/8591506/items/CH3D6EMR",
+                "type": "application/json"
+            },
+            "enclosure": {
+                "href": "file:///E:/Zotero/storage/3B8LI3SI/Dyre%E5%92%8CEdiger%20-%202026%20-%20Physics%20and%20chemistry%20perspectives%20on%20three%20unsolved%20problems%20in%20glass%20science.pdf",
+                "type": "application/pdf",
+                "title": "Dyre和Ediger - 2026 - Physics and chemistry perspectives on three unsolved problems in glass science.pdf",
+                "length": 3235824
+            }
+        },
+        "meta": {
+            "numChildren": 0
+        },
+        "data": {
+            "key": "3B8LI3SI",
+            "version": 14916,
+            "itemType": "attachment",
+            "title": "PDF",
+            "parentItem": "CH3D6EMR",
+            "linkMode": "imported_file",
+            "contentType": "application/pdf",
+            "charset": "",
+            "filename": "Dyre和Ediger - 2026 - Physics and chemistry perspectives on three unsolved problems in glass science.pdf",
+            "tags": [],
+            "relations": {},
+            "dateAdded": "2026-05-14T13:55:34Z",
+            "dateModified": "2026-05-14T13:55:55Z"
+        }
+    },
+    {
+        "key": "CH3D6EMR",
+        "version": 14916,
+        "library": {
+            "type": "user",
+            "id": 8591506,
+            "name": "我的文库",
+            "links": {
+                "self": {
+                    "href": "http://localhost:23119/api/users/8591506",
+                    "type": "application/json"
+                },
+                "alternate": {
+                    "href": "https://www.zotero.org/users/8591506",
+                    "type": "text/html"
+                }
+            }
+        },
+        "links": {
+            "self": {
+                "href": "http://localhost:23119/api/users/8591506/items/CH3D6EMR",
+                "type": "application/json"
+            },
+            "alternate": {
+                "href": "https://www.zotero.org/users/8591506/items/CH3D6EMR",
+                "type": "text/html"
+            },
+            "attachment": {
+                "href": "http://localhost:23119/api/users/8591506/items/3B8LI3SI",
+                "type": "application/json",
+                "attachmentType": "application/pdf",
+                "attachmentSize": 3235824
+            }
+        },
+        "meta": {
+            "creatorSummary": "⁨Dyre⁩和⁨Ediger⁩",
+            "parsedDate": "2026-05-07",
+            "numChildren": 1
+        },
+        "data": {
+            "key": "CH3D6EMR",
+            "version": 14916,
+            "itemType": "journalArticle",
+            "title": "Physics and chemistry perspectives on three unsolved problems in glass science",
+            "date": "2026-05-07",
+            "language": "en",
+            "libraryCatalog": "DOI.org (Crossref)",
+            "url": "https://www.nature.com/articles/s42254-026-00940-x",
+            "accessDate": "2026-05-14T13:55:55Z",
+            "publicationTitle": "Nature Reviews Physics",
+            "DOI": "10.1038/s42254-026-00940-x",
+            "journalAbbreviation": "Nat Rev Phys",
+            "ISSN": "2522-5820",
+            "creators": [
+                {
+                    "firstName": "Jeppe C.",
+                    "lastName": "Dyre",
+                    "creatorType": "author"
+                },
+                {
+                    "firstName": "Mark D.",
+                    "lastName": "Ediger",
+                    "creatorType": "author"
+                }
+            ],
+            "tags": [],
+            "collections": [
+                "5SF4CELF"
+            ],
+            "relations": {},
+            "dateAdded": "2026-05-14T13:55:55Z",
+            "dateModified": "2026-05-14T13:55:55Z"
+        }
+    },
+    {
+        "key": "WTXXGQCR",
+        "version": 14864,
+        "library": {
+            "type": "user",
+            "id": 8591506,
+            "name": "我的文库",
+            "links": {
+                "self": {
+                    "href": "http://localhost:23119/api/users/8591506",
+                    "type": "application/json"
+                },
+                "alternate": {
+                    "href": "https://www.zotero.org/users/8591506",
+                    "type": "text/html"
+                }
+            }
+        },
+        "links": {
+            "self": {
+                "href": "http://localhost:23119/api/users/8591506/items/WTXXGQCR",
+                "type": "application/json"
+            },
+            "alternate": {
+                "href": "https://www.zotero.org/users/8591506/items/WTXXGQCR",
+                "type": "text/html"
+            },
+            "up": {
+                "href": "http://localhost:23119/api/users/8591506/items/PCEQJPB2",
+                "type": "application/json"
+            },
+            "enclosure": {
+                "href": "file:///E:/Zotero/storage/WTXXGQCR/Faupel%20%E7%AD%89%20-%202003%20-%20Diffusion%20in%20metallic%20glasses%20and%20supercooled%20melts.pdf",
+                "type": "application/pdf",
+                "title": "Faupel 等 - 2003 - Diffusion in metallic glasses and supercooled melts.pdf",
+                "length": 814784
+            }
+        },
+        "meta": {
+            "numChildren": 0
+        },
+        "data": {
+            "key": "WTXXGQCR",
+            "version": 14864,
+            "itemType": "attachment",
+            "title": "Full Text PDF",
+            "url": "https://journals.aps.org/rmp/pdf/10.1103/RevModPhys.75.237",
+            "accessDate": "2026-05-14T12:26:34Z",
+            "parentItem": "PCEQJPB2",
+            "linkMode": "imported_url",
+            "contentType": "application/pdf",
+            "charset": "",
+            "filename": "Faupel 等 - 2003 - Diffusion in metallic glasses and supercooled melts.pdf",
+            "tags": [],
+            "relations": {},
+            "dateAdded": "2026-05-14T12:26:34Z",
+            "dateModified": "2026-05-14T12:26:34Z"
+        }
+    },
+    {
+        "key": "P57VXIWR",
+        "version": 14812,
+        "library": {
+            "type": "user",
+            "id": 8591506,
+            "name": "我的文库",
+            "links": {
+                "self": {
+                    "href": "http://localhost:23119/api/users/8591506",
+                    "type": "application/json"
+                },
+                "alternate": {
+                    "href": "https://www.zotero.org/users/8591506",
+                    "type": "text/html"
+                }
+            }
+        },
+        "links": {
+            "self": {
+                "href": "http://localhost:23119/api/users/8591506/items/P57VXIWR",
+                "type": "application/json"
+            },
+            "alternate": {
+                "href": "https://www.zotero.org/users/8591506/items/P57VXIWR",
+                "type": "text/html"
+            },
+            "attachment": {
+                "href": "http://localhost:23119/api/users/8591506/items/5VB9M34D",
+                "type": "application/json",
+                "attachmentType": "application/pdf",
+                "attachmentSize": 7936254
+            }
+        },
+        "meta": {
+            "creatorSummary": "Pappu 等",
+            "parsedDate": "2023-07-26",
+            "numChildren": 1
+        },
+        "data": {
+            "key": "P57VXIWR",
+            "version": 14812,
+            "itemType": "journalArticle",
+            "title": "Phase Transitions of Associative Biomacromolecules",
+            "date": "2023-07-26",
+            "language": "en",
+            "libraryCatalog": "DOI.org (Crossref)",
+            "url": "https://pubs.acs.org/doi/10.1021/acs.chemrev.2c00814",
+            "accessDate": "2026-04-27T13:10:57Z",
+            "rights": "https://doi.org/10.15223/policy-029",
+            "volume": "123",
+            "pages": "8945-8987",
+            "publicationTitle": "Chemical Reviews",
+            "DOI": "10.1021/acs.chemrev.2c00814",
+            "issue": "14",
+            "journalAbbreviation": "Chem. Rev.",
+            "ISSN": "0009-2665, 1520-6890",
+            "creators": [
+                {
+                    "firstName": "Rohit V.",
+                    "lastName": "Pappu",
+                    "creatorType": "author"
+                },
+                {
+                    "firstName": "Samuel R.",
+                    "lastName": "Cohen",
+                    "creatorType": "author"
+                },
+                {
+                    "firstName": "Furqan",
+                    "lastName": "Dar",
+                    "creatorType": "author"
+                },
+                {
+                    "firstName": "Mina",
+                    "lastName": "Farag",
+                    "creatorType": "author"
+                },
+                {
+                    "firstName": "Mrityunjoy",
+                    "lastName": "Kar",
+                    "creatorType": "author"
+                }
+            ],
+            "tags": [],
+            "collections": [
+                "5SF4CELF"
+            ],
+            "relations": {},
+            "dateAdded": "2026-04-27T13:10:57Z",
+            "dateModified": "2026-05-14T11:25:17Z"
+        }
+    },
+    {
+        "key": "2IXUB85Z",
+        "version": 14822,
+        "library": {
+            "type": "user",
+            "id": 8591506,
+            "name": "我的文库",
+            "links": {
+                "self": {
+                    "href": "http://localhost:23119/api/users/8591506",
+                    "type": "application/json"
+                },
+                "alternate": {
+                    "href": "https://www.zotero.org/users/8591506",
+                    "type": "text/html"
+                }
+            }
+        },
+        "links": {
+            "self": {
+                "href": "http://localhost:23119/api/users/8591506/items/2IXUB85Z",
+                "type": "application/json"
+            },
+            "alternate": {
+                "href": "https://www.zotero.org/users/8591506/items/2IXUB85Z",
+                "type": "text/html"
+            },
+            "attachment": {
+                "href": "http://localhost:23119/api/users/8591506/items/TZWRZXQL",
+                "type": "application/json",
+                "attachmentType": "application/pdf",
+                "attachmentSize": 2438140
+            }
+        },
+        "meta": {
+            "creatorSummary": "Qian 等",
+            "parsedDate": "2019-06",
+            "numChildren": 1
+        },
+        "data": {
+            "key": "2IXUB85Z",
+            "version": 14822,
+            "itemType": "journalArticle",
+            "title": "Glass Transition Phenomenon for Conjugated Polymers",
+            "abstractNote": "Abstract\n            Conjugated polymers are emerging as promising building blocks for a broad range of modern applications including skin‐like electronics, wearable optoelectronics, and sensory technologies. In the past three decades, the optical and electronic properties of conjugated polymers have been extensively studied, while their thermomechanical properties, especially the glass transition phenomenon which fundamentally represents the polymer chain dynamics, have received much less attention. Currently, there is a lack of design rules that underpin the glass transition temperature of these semirigid conjugated polymers, putting a constraint on the rational polymer design for flexible stretchable devices and stable polymer glass that is needed for the devices’ long‐term morphology stability. In this review article, the glass transition phenomenon for polymers, glass transition theories, and characterization techniques are first discussed. Then previous studies on the glass transition phenomenon of conjugated polymers are reviewed and a few empirical design rules are proposed to fine‐tune the glass transition temperature for conjugated polymers. The review paper is finished with perspectives on future directions on studying the glass transition phenomena of conjugated polymers. The goal of this perspective is to draw attention to challenges and opportunities of controlling, predicting, and designing polymeric semiconductors, specifically to accommodate their end use.",
+            "date": "06/2019",
+            "language": "en",
+            "libraryCatalog": "DOI.org (Crossref)",
+            "url": "https://onlinelibrary.wiley.com/doi/10.1002/macp.201900062",
+            "accessDate": "2026-04-27T13:11:31Z",
+            "volume": "220",
+            "pages": "1900062",
+            "publicationTitle": "Macromolecular Chemistry and Physics",
+            "DOI": "10.1002/macp.201900062",
+            "issue": "11",
+            "journalAbbreviation": "Macro Chemistry & Physics",
+            "ISSN": "1022-1352, 1521-3935",
+            "creators": [
+                {
+                    "firstName": "Zhiyuan",
+                    "lastName": "Qian",
+                    "creatorType": "author"
+                },
+                {
+                    "firstName": "Zhiqiang",
+                    "lastName": "Cao",
+                    "creatorType": "author"
+                },
+                {
+                    "firstName": "Luke",
+                    "lastName": "Galuska",
+                    "creatorType": "author"
+                },
+                {
+                    "firstName": "Song",
+                    "lastName": "Zhang",
+                    "creatorType": "author"
+                },
+                {
+                    "firstName": "Jie",
+                    "lastName": "Xu",
+                    "creatorType": "author"
+                },
+                {
+                    "firstName": "Xiaodan",
+                    "lastName": "Gu",
+                    "creatorType": "author"
+                }
+            ],
+            "tags": [],
+            "collections": [
+                "5SF4CELF"
+            ],
+            "relations": {},
+            "dateAdded": "2026-04-27T13:11:31Z",
+            "dateModified": "2026-05-14T11:25:17Z"
+        }
+    },
+    {
+        "key": "RA6YWBUF",
+        "version": 14822,
+        "library": {
+            "type": "user",
+            "id": 8591506,
+            "name": "我的文库",
+            "links": {
+                "self": {
+                    "href": "http://localhost:23119/api/users/8591506",
+                    "type": "application/json"
+                },
+                "alternate": {
+                    "href": "https://www.zotero.org/users/8591506",
+                    "type": "text/html"
+                }
+            }
+        },
+        "links": {
+            "self": {
+                "href": "http://localhost:23119/api/users/8591506/items/RA6YWBUF",
+                "type": "application/json"
+            },
+            "alternate": {
+                "href": "https://www.zotero.org/users/8591506/items/RA6YWBUF",
+                "type": "text/html"
+            },
+            "attachment": {
+                "href": "http://localhost:23119/api/users/8591506/items/AG8CJUHW",
+                "type": "application/json",
+                "attachmentType": "application/pdf",
+                "attachmentSize": 1090784
+            }
+        },
+        "meta": {
+            "creatorSummary": "⁨Yoon⁩和⁨McKenna⁩",
+            "parsedDate": "2018-12-07",
+            "numChildren": 1
+        },
+        "data": {
+            "key": "RA6YWBUF",
+            "version": 14822,
+            "itemType": "journalArticle",
+            "title": "Testing the paradigm of an ideal glass transition: Dynamics of an ultrastable polymeric glass",
+            "abstractNote": "Measurements on nanogram samples of ultrastable polymer Teflon films challenge paradigms of the glass transition event.\n          , \n            \n              A major challenge to understanding glass-forming materials is obtaining equilibrium data far below the laboratory glass transition temperature\n              T\n              g\n              . The challenge arises because it takes geologic aging times to achieve the equilibrium glassy state when temperatures are well below\n              T\n              g\n              . Here, we finesse this problem through measurements on an ultrastable amorphous Teflon with fictive temperature\n              T\n              f\n              near to its Kauzmann temperature\n              T\n              K\n              . In the window between\n              T\n              f\n              and\n              T\n              g\n              , the material has a lower molecular mobility than the equilibrium state because of its low specific volume and enthalpy. Our measurements show that the determined scaled relaxation times deviate strongly from the classical expectation of divergence of time scales at a finite temperature. The results challenge the view of an ideal glass transition at or near to\n              T\n              K\n              .",
+            "date": "2018-12-07",
+            "language": "en",
+            "shortTitle": "Testing the paradigm of an ideal glass transition",
+            "libraryCatalog": "DOI.org (Crossref)",
+            "url": "https://www.science.org/doi/10.1126/sciadv.aau5423",
+            "accessDate": "2026-04-27T13:13:20Z",
+            "volume": "4",
+            "pages": "eaau5423",
+            "publicationTitle": "Science Advances",
+            "DOI": "10.1126/sciadv.aau5423",
+            "issue": "12",
+            "journalAbbreviation": "Sci. Adv.",
+            "ISSN": "2375-2548",
+            "creators": [
+                {
+                    "firstName": "Heedong",
+                    "lastName": "Yoon",
+                    "creatorType": "author"
+                },
+                {
+                    "firstName": "Gregory B.",
+                    "lastName": "McKenna",
+                    "creatorType": "author"
+                }
+            ],
+            "tags": [],
+            "collections": [
+                "5SF4CELF"
+            ],
+            "relations": {},
+            "dateAdded": "2026-04-27T13:13:20Z",
+            "dateModified": "2026-05-14T11:25:17Z"
+        }
+    },
+    {
+        "key": "688EC797",
+        "version": 14822,
+        "library": {
+            "type": "user",
+            "id": 8591506,
+            "name": "我的文库",
+            "links": {
+                "self": {
+                    "href": "http://localhost:23119/api/users/8591506",
+                    "type": "application/json"
+                },
+                "alternate": {
+                    "href": "https://www.zotero.org/users/8591506",
+                    "type": "text/html"
+                }
+            }
+        },
+        "links": {
+            "self": {
+                "href": "http://localhost:23119/api/users/8591506/items/688EC797",
+                "type": "application/json"
+            },
+            "alternate": {
+                "href": "https://www.zotero.org/users/8591506/items/688EC797",
+                "type": "text/html"
+            },
+            "attachment": {
+                "href": "http://localhost:23119/api/users/8591506/items/JKIYH45U",
+                "type": "application/json",
+                "attachmentType": "application/pdf",
+                "attachmentSize": 1384400
+            }
+        },
+        "meta": {
+            "creatorSummary": "Monnier 等",
+            "parsedDate": "2021-03-19",
+            "numChildren": 1
+        },
+        "data": {
+            "key": "688EC797",
+            "version": 14822,
+            "itemType": "journalArticle",
+            "title": "Reaching the Ideal Glass in Polymer Spheres: Thermodynamics and Vibrational Density of States",
+            "date": "2021-3-19",
+            "language": "en",
+            "shortTitle": "Reaching the Ideal Glass in Polymer Spheres",
+            "libraryCatalog": "DOI.org (Crossref)",
+            "url": "https://link.aps.org/doi/10.1103/PhysRevLett.126.118004",
+            "accessDate": "2026-04-27T13:14:42Z",
+            "volume": "126",
+            "pages": "118004",
+            "publicationTitle": "Physical Review Letters",
+            "DOI": "10.1103/PhysRevLett.126.118004",
+            "issue": "11",
+            "journalAbbreviation": "Phys. Rev. Lett.",
+            "ISSN": "0031-9007, 1079-7114",
+            "creators": [
+                {
+                    "firstName": "Xavier",
+                    "lastName": "Monnier",
+                    "creatorType": "author"
+                },
+                {
+                    "firstName": "Juan",
+                    "lastName": "Colmenero",
+                    "creatorType": "author"
+                },
+                {
+                    "firstName": "Marcel",
+                    "lastName": "Wolf",
+                    "creatorType": "author"
+                },
+                {
+                    "firstName": "Daniele",
+                    "lastName": "Cangialosi",
+                    "creatorType": "author"
+                }
+            ],
+            "tags": [],
+            "collections": [
+                "5SF4CELF"
+            ],
+            "relations": {},
+            "dateAdded": "2026-04-27T13:14:42Z",
+            "dateModified": "2026-05-14T11:25:17Z"
+        }
+    },
+    {
+        "key": "PFTBNLU8",
+        "version": 14731,
+        "library": {
+            "type": "user",
+            "id": 8591506,
+            "name": "我的文库",
+            "links": {
+                "self": {
+                    "href": "http://localhost:23119/api/users/8591506",
+                    "type": "application/json"
+                },
+                "alternate": {
+                    "href": "https://www.zotero.org/users/8591506",
+                    "type": "text/html"
+                }
+            }
+        },
+        "links": {
+            "self": {
+                "href": "http://localhost:23119/api/users/8591506/items/PFTBNLU8",
+                "type": "application/json"
+            },
+            "alternate": {
+                "href": "https://www.zotero.org/users/8591506/items/PFTBNLU8",
+                "type": "text/html"
+            },
+            "attachment": {
+                "href": "http://localhost:23119/api/users/8591506/items/J5TJG2LT",
+                "type": "application/json",
+                "attachmentType": "application/pdf",
+                "attachmentSize": 4173436
+            }
+        },
+        "meta": {
+            "creatorSummary": "Ediger",
+            "parsedDate": "2017-12-07",
+            "numChildren": 4
+        },
+        "data": {
+            "key": "PFTBNLU8",
+            "version": 14731,
+            "itemType": "journalArticle",
+            "title": "Perspective: Highly stable vapor-deposited glasses",
+            "abstractNote": "This article describes recent progress in understanding highly stable glasses prepared by physical vapor deposition and provides perspective on further research directions for the field. For a given molecule, vapor-deposited glasses can have higher density and lower enthalpy than any glass that can be prepared by the more traditional route of cooling a liquid, and such glasses also exhibit greatly enhanced kinetic stability. Because vapor-deposited glasses can approach the bottom of the amorphous part of the potential energy landscape, they provide insights into the properties expected for the “ideal glass.” Connections between vapor-deposited glasses, liquid-cooled glasses, and deeply supercooled liquids are explored. The generality of stable glass formation for organic molecules is discussed along with the prospects for stable glasses of other types of materials.",
+            "date": "2017-12-07",
+            "language": "en",
+            "shortTitle": "Perspective",
+            "libraryCatalog": "DOI.org (Crossref)",
+            "url": "https://pubs.aip.org/jcp/article/147/21/210901/832015/Perspective-Highly-stable-vapor-deposited-glasses",
+            "accessDate": "2026-05-11T15:48:51Z",
+            "volume": "147",
+            "pages": "210901",
+            "publicationTitle": "The Journal of Chemical Physics",
+            "DOI": "10.1063/1.5006265",
+            "issue": "21",
+            "ISSN": "0021-9606, 1089-7690",
+            "creators": [
+                {
+                    "firstName": "M. D.",
+                    "lastName": "Ediger",
+                    "creatorType": "author"
+                }
+            ],
+            "tags": [],
+            "collections": [
+                "5SF4CELF"
+            ],
+            "relations": {},
+            "dateAdded": "2026-05-11T15:48:51Z",
+            "dateModified": "2026-05-14T10:42:15Z"
+        }
+    },
+    {
+        "key": "PCEQJPB2",
+        "version": 14731,
+        "library": {
+            "type": "user",
+            "id": 8591506,
+            "name": "我的文库",
+            "links": {
+                "self": {
+                    "href": "http://localhost:23119/api/users/8591506",
+                    "type": "application/json"
+                },
+                "alternate": {
+                    "href": "https://www.zotero.org/users/8591506",
+                    "type": "text/html"
+                }
+            }
+        },
+        "links": {
+            "self": {
+                "href": "http://localhost:23119/api/users/8591506/items/PCEQJPB2",
+                "type": "application/json"
+            },
+            "alternate": {
+                "href": "https://www.zotero.org/users/8591506/items/PCEQJPB2",
+                "type": "text/html"
+            },
+            "attachment": {
+                "href": "http://localhost:23119/api/users/8591506/items/WTXXGQCR",
+                "type": "application/json",
+                "attachmentType": "application/pdf",
+                "attachmentSize": 814784
+            }
+        },
+        "meta": {
+            "creatorSummary": "Faupel 等",
+            "parsedDate": "2003-02-24",
+            "numChildren": 1
+        },
+        "data": {
+            "key": "PCEQJPB2",
+            "version": 14731,
+            "itemType": "journalArticle",
+            "title": "Diffusion in metallic glasses and supercooled melts",
+            "date": "2003-2-24",
+            "language": "en",
+            "libraryCatalog": "DOI.org (Crossref)",
+            "url": "https://link.aps.org/doi/10.1103/RevModPhys.75.237",
+            "accessDate": "2026-05-12T02:31:42Z",
+            "rights": "http://link.aps.org/licenses/aps-default-license",
+            "volume": "75",
+            "pages": "237-280",
+            "publicationTitle": "Reviews of Modern Physics",
+            "DOI": "10.1103/RevModPhys.75.237",
+            "issue": "1",
+            "journalAbbreviation": "Rev. Mod. Phys.",
+            "ISSN": "0034-6861, 1539-0756",
+            "creators": [
+                {
+                    "firstName": "Franz",
+                    "lastName": "Faupel",
+                    "creatorType": "author"
+                },
+                {
+                    "firstName": "Werner",
+                    "lastName": "Frank",
+                    "creatorType": "author"
+                },
+                {
+                    "firstName": "Michael-Peter",
+                    "lastName": "Macht",
+                    "creatorType": "author"
+                },
+                {
+                    "firstName": "Helmut",
+                    "lastName": "Mehrer",
+                    "creatorType": "author"
+                },
+                {
+                    "firstName": "Volkmar",
+                    "lastName": "Naundorf",
+                    "creatorType": "author"
+                },
+                {
+                    "firstName": "Klaus",
+                    "lastName": "Rätzke",
+                    "creatorType": "author"
+                },
+                {
+                    "firstName": "Herbert R.",
+                    "lastName": "Schober",
+                    "creatorType": "author"
+                },
+                {
+                    "firstName": "Suman K.",
+                    "lastName": "Sharma",
+                    "creatorType": "author"
+                },
+                {
+                    "firstName": "Helmar",
+                    "lastName": "Teichler",
+                    "creatorType": "author"
+                }
+            ],
+            "tags": [],
+            "collections": [
+                "5SF4CELF"
+            ],
+            "relations": {},
+            "dateAdded": "2026-05-12T02:31:42Z",
+            "dateModified": "2026-05-14T10:42:15Z"
+        }
+    },
+    {
+        "key": "DQMVX8KP",
+        "version": 14721,
+        "library": {
+            "type": "user",
+            "id": 8591506,
+            "name": "我的文库",
+            "links": {
+                "self": {
+                    "href": "http://localhost:23119/api/users/8591506",
+                    "type": "application/json"
+                },
+                "alternate": {
+                    "href": "https://www.zotero.org/users/8591506",
+                    "type": "text/html"
+                }
+            }
+        },
+        "links": {
+            "self": {
+                "href": "http://localhost:23119/api/users/8591506/items/DQMVX8KP",
+                "type": "application/json"
+            },
+            "alternate": {
+                "href": "https://www.zotero.org/users/8591506/items/DQMVX8KP",
+                "type": "text/html"
+            },
+            "attachment": {
+                "href": "http://localhost:23119/api/users/8591506/items/GRX7HKUF",
+                "type": "application/json",
+                "attachmentType": "application/pdf",
+                "attachmentSize": 1323899
+            }
+        },
+        "meta": {
+            "creatorSummary": "Nair 等",
+            "parsedDate": "2016",
+            "numChildren": 1
+        },
+        "data": {
+            "key": "DQMVX8KP",
+            "version": 14721,
+            "itemType": "journalArticle",
+            "title": "Process, structure, property and applications of metallic glasses",
+            "abstractNote": "Metallic glasses (MGs) are gaining immense technological significance due to their unique structure-property relationship with renewed interest in diverse field of applications including biomedical implants, commercial products, machinery parts, and micro-electro-mechanical systems (MEMS). Various processing routes have been adopted to fabricate MGs with short-range ordering which is believed to be the genesis of unique structure. Understanding the structure of these unique materials is a long-standing unsolved mystery. Unlike crystalline counterpart, the outstanding properties of metallic glasses owing to the absence of grain boundaries is reported to exhibit high hardness, excellent strength, high elastic strain, and anti-corrosion properties. The combination of these remarkable properties would significantly contribute to improvement of performance and reliability of these materials when incorporated as bio-implants. The nucleation and growth of metallic glasses is driven by thermodynamics and kinetics in non-equilibrium conditions. This comprehensive review article discusses the various attributes of metallic glasses with an aim to understand the fundamentals of relationship process-structure-property existing in such unique class of material.",
+            "date": "2016",
+            "language": "en",
+            "libraryCatalog": "DOI.org (Crossref)",
+            "url": "http://www.aimspress.com/article/10.3934/matersci.2016.3.1022",
+            "accessDate": "2026-04-24T06:48:19Z",
+            "volume": "3",
+            "pages": "1022-1053",
+            "publicationTitle": "AIMS Materials Science",
+            "DOI": "10.3934/matersci.2016.3.1022",
+            "issue": "3",
+            "ISSN": "2372-0484",
+            "creators": [
+                {
+                    "firstName": "Bindusri",
+                    "lastName": "Nair",
+                    "creatorType": "author"
+                },
+                {
+                    "firstName": "B.",
+                    "lastName": "Geetha Priyadarshini",
+                    "creatorType": "author"
+                },
+                {
+                    "name": "Nanotech Research Innovation and Incubation Centre, PSG Institute of Advanced Studies, Coimbatore, Tamil Nadu, India-641004",
+                    "creatorType": "author"
+                }
+            ],
+            "tags": [],
+            "collections": [
+                "5SF4CELF"
+            ],
+            "relations": {
+                "dc:replaces": [
+                    "http://zotero.org/users/8591506/items/EQQVDB2N"
+                ]
+            },
+            "dateAdded": "2026-04-24T06:48:19Z",
+            "dateModified": "2026-05-14T10:42:14Z"
+        }
+    },
+    {
+        "key": "PJ6BW7AK",
+        "version": 14721,
+        "library": {
+            "type": "user",
+            "id": 8591506,
+            "name": "我的文库",
+            "links": {
+                "self": {
+                    "href": "http://localhost:23119/api/users/8591506",
+                    "type": "application/json"
+                },
+                "alternate": {
+                    "href": "https://www.zotero.org/users/8591506",
+                    "type": "text/html"
+                }
+            }
+        },
+        "links": {
+            "self": {
+                "href": "http://localhost:23119/api/users/8591506/items/PJ6BW7AK",
+                "type": "application/json"
+            },
+            "alternate": {
+                "href": "https://www.zotero.org/users/8591506/items/PJ6BW7AK",
+                "type": "text/html"
+            },
+            "attachment": {
+                "href": "http://localhost:23119/api/users/8591506/items/CMALIS4C",
+                "type": "application/json",
+                "attachmentType": "application/pdf",
+                "attachmentSize": 11289586
+            }
+        },
+        "meta": {
+            "creatorSummary": "Stachurski 等",
+            "parsedDate": "2021",
+            "numChildren": 2
+        },
+        "data": {
+            "key": "PJ6BW7AK",
+            "version": 14721,
+            "itemType": "book",
+            "title": "An introdiction to metallic glasses and amorphous metals",
+            "date": "2021",
+            "language": "en",
+            "libraryCatalog": "Library of Congress ISBN",
+            "callNumber": "TN693.M4 S73 2021",
+            "url": "https://doi.org/10.1016/c2018-0-04159-6",
+            "place": "Amsterdam, Netherlands ; Cambridge, MA",
+            "publisher": "Elsevier",
+            "ISBN": "978-0-12-819418-8",
+            "numPages": "359",
+            "DOI": "10.1016/c2018-0-04159-6",
+            "creators": [
+                {
+                    "firstName": "Z. H.",
+                    "lastName": "Stachurski",
+                    "creatorType": "author"
+                },
+                {
+                    "firstName": "Gang",
+                    "lastName": "Wang",
+                    "creatorType": "author"
+                },
+                {
+                    "firstName": "Xiaohua",
+                    "lastName": "Tan",
+                    "creatorType": "author"
+                }
+            ],
+            "tags": [
+                {
+                    "tag": "Metallic glasses"
+                }
+            ],
+            "collections": [
+                "5SF4CELF"
+            ],
+            "relations": {},
+            "dateAdded": "2026-04-24T06:56:51Z",
+            "dateModified": "2026-05-14T10:42:14Z"
+        }
+    },
+    {
+        "key": "6LDANHB5",
+        "version": 14721,
+        "library": {
+            "type": "user",
+            "id": 8591506,
+            "name": "我的文库",
+            "links": {
+                "self": {
+                    "href": "http://localhost:23119/api/users/8591506",
+                    "type": "application/json"
+                },
+                "alternate": {
+                    "href": "https://www.zotero.org/users/8591506",
+                    "type": "text/html"
+                }
+            }
+        },
+        "links": {
+            "self": {
+                "href": "http://localhost:23119/api/users/8591506/items/6LDANHB5",
+                "type": "application/json"
+            },
+            "alternate": {
+                "href": "https://www.zotero.org/users/8591506/items/6LDANHB5",
+                "type": "text/html"
+            },
+            "attachment": {
+                "href": "http://localhost:23119/api/users/8591506/items/BZQA3R95",
+                "type": "application/json",
+                "attachmentType": "application/pdf",
+                "attachmentSize": 960965
+            }
+        },
+        "meta": {
+            "creatorSummary": "Goldstein",
+            "parsedDate": "1963-12-15",
+            "numChildren": 1
+        },
+        "data": {
+            "key": "6LDANHB5",
+            "version": 14721,
+            "itemType": "journalArticle",
+            "title": "Some Thermodynamic Aspects of the Glass Transition: Free Volume, Entropy, and Enthalpy Theories",
+            "abstractNote": "The well-known equation of Davies and Jones for the pressure dependence of the glass transition temperature, dTg/dP=Δβ/Δα=TgVΔα/ΔCp, depends on two independently testable hypotheses: that a one-parameter description of the excess thermodynamic functions is adequate, and that the glass transition occurs when some one thermodynamic function reaches a critical value. It is concluded on the basis of experimental data available that dTg/dP&lt;Δβ/Δα and that dTg/dP=TgVΔα/ΔCp, which suggests that a one-parameter description will not do, and that either the entropy or the enthalpy rather than the free volume determines the transition. An examination of specific-heat data leads to the conclusion that the only way to reconcile the above results with the WLF equation is to assume that enthalpy per molecular unit rather than free-volume fraction is the determining variable.",
+            "date": "1963-12-15",
+            "language": "en",
+            "shortTitle": "Some Thermodynamic Aspects of the Glass Transition",
+            "libraryCatalog": "DOI.org (Crossref)",
+            "url": "https://pubs.aip.org/jcp/article/39/12/3369/208196/Some-Thermodynamic-Aspects-of-the-Glass-Transition",
+            "accessDate": "2026-04-24T14:34:25Z",
+            "volume": "39",
+            "pages": "3369-3374",
+            "publicationTitle": "The Journal of Chemical Physics",
+            "DOI": "10.1063/1.1734202",
+            "issue": "12",
+            "ISSN": "0021-9606, 1089-7690",
+            "creators": [
+                {
+                    "firstName": "Martin",
+                    "lastName": "Goldstein",
+                    "creatorType": "author"
+                }
+            ],
+            "tags": [],
+            "collections": [
+                "5SF4CELF"
+            ],
+            "relations": {},
+            "dateAdded": "2026-04-24T14:34:25Z",
+            "dateModified": "2026-05-14T10:42:14Z"
+        }
+    },
+    {
+        "key": "3L4SQLXD",
+        "version": 14731,
+        "library": {
+            "type": "user",
+            "id": 8591506,
+            "name": "我的文库",
+            "links": {
+                "self": {
+                    "href": "http://localhost:23119/api/users/8591506",
+                    "type": "application/json"
+                },
+                "alternate": {
+                    "href": "https://www.zotero.org/users/8591506",
+                    "type": "text/html"
+                }
+            }
+        },
+        "links": {
+            "self": {
+                "href": "http://localhost:23119/api/users/8591506/items/3L4SQLXD",
+                "type": "application/json"
+            },
+            "alternate": {
+                "href": "https://www.zotero.org/users/8591506/items/3L4SQLXD",
+                "type": "text/html"
+            },
+            "attachment": {
+                "href": "http://localhost:23119/api/users/8591506/items/67UCEFRU",
+                "type": "application/json",
+                "attachmentType": "application/pdf",
+                "attachmentSize": 5190838
+            }
+        },
+        "meta": {
+            "creatorSummary": "Rodriguez-Tinoco 等",
+            "parsedDate": "2022-05",
+            "numChildren": 5
+        },
+        "data": {
+            "key": "3L4SQLXD",
+            "version": 14731,
+            "itemType": "journalArticle",
+            "title": "Ultrastable glasses: new perspectives for an old problem",
+            "abstractNote": "Abstract\n            Ultrastable glasses (mostly prepared from the vapor phase under optimized deposition conditions) represent a unique class of materials with low enthalpies and high kinetic stabilities. These highly stable and dense glasses show unique physicochemical properties, such as high thermal stability, improved mechanical properties or anomalous transitions into the supercooled liquid, offering unprecedented opportunities to understand many aspects of the glassy state. Their improved properties with respect to liquid-cooled glasses also open new prospects to their use in applications where liquid-cooled glasses failed or where not considered as usable materials. In this review article we summarize the state of the art of vapor-deposited (and other) ultrastable glasses with a focus on the mechanism of equilibration, the transformation to the liquid state and the low temperature properties. The review contains information on organic, metallic, polymeric and chalcogenide glasses and an updated list with relevant properties of all materials known today to form a stable glass.",
+            "date": "05/2022",
+            "language": "en",
+            "shortTitle": "Ultrastable glasses",
+            "libraryCatalog": "DOI.org (Crossref)",
+            "url": "https://link.springer.com/10.1007/s40766-022-00029-y",
+            "accessDate": "2026-04-27T13:11:17Z",
+            "volume": "45",
+            "pages": "325-406",
+            "publicationTitle": "La Rivista del Nuovo Cimento",
+            "DOI": "10.1007/s40766-022-00029-y",
+            "issue": "5",
+            "journalAbbreviation": "Riv. Nuovo Cim.",
+            "ISSN": "0393-697X, 1826-9850",
+            "creators": [
+                {
+                    "firstName": "Cristian",
+                    "lastName": "Rodriguez-Tinoco",
+                    "creatorType": "author"
+                },
+                {
+                    "firstName": "Marta",
+                    "lastName": "Gonzalez-Silveira",
+                    "creatorType": "author"
+                },
+                {
+                    "firstName": "Miguel Angel",
+                    "lastName": "Ramos",
+                    "creatorType": "author"
+                },
+                {
+                    "firstName": "Javier",
+                    "lastName": "Rodriguez-Viejo",
+                    "creatorType": "author"
+                }
+            ],
+            "tags": [],
+            "collections": [
+                "5SF4CELF"
+            ],
+            "relations": {},
+            "dateAdded": "2026-04-27T13:11:17Z",
+            "dateModified": "2026-05-14T10:42:14Z"
+        }
+    },
+    {
+        "key": "ZGJJ3WN7",
+        "version": 14520,
+        "library": {
+            "type": "user",
+            "id": 8591506,
+            "name": "我的文库",
+            "links": {
+                "self": {
+                    "href": "http://localhost:23119/api/users/8591506",
+                    "type": "application/json"
+                },
+                "alternate": {
+                    "href": "https://www.zotero.org/users/8591506",
+                    "type": "text/html"
+                }
+            }
+        },
+        "links": {
+            "self": {
+                "href": "http://localhost:23119/api/users/8591506/items/ZGJJ3WN7",
+                "type": "application/json"
+            },
+            "alternate": {
+                "href": "https://www.zotero.org/users/8591506/items/ZGJJ3WN7",
+                "type": "text/html"
+            },
+            "up": {
+                "href": "http://localhost:23119/api/users/8591506/items/3L4SQLXD",
+                "type": "application/json"
+            },
+            "enclosure": {
+                "href": "file:///E:/Zotero/storage/ZGJJ3WN7/Rodriguez-Tinoco%20%E7%AD%89%20-%202022%20-%20Ultrastable%20glasses%20new%20perspectives%20for%20an%20old%20problem.pdf",
+                "type": "application/pdf",
+                "title": "Rodriguez-Tinoco 等 - 2022 - Ultrastable glasses new perspectives for an old problem.pdf",
+                "length": 5190838
+            }
+        },
+        "meta": {
+            "numChildren": 0
+        },
+        "data": {
+            "key": "ZGJJ3WN7",
+            "version": 14520,
+            "itemType": "attachment",
+            "title": "全文",
+            "url": "https://link.springer.com/content/pdf/10.1007/s40766-022-00029-y.pdf",
+            "accessDate": "2026-05-12T03:25:49Z",
+            "parentItem": "3L4SQLXD",
+            "linkMode": "imported_url",
+            "contentType": "application/pdf",
+            "charset": "",
+            "filename": "Rodriguez-Tinoco 等 - 2022 - Ultrastable glasses new perspectives for an old problem.pdf",
+            "tags": [],
+            "relations": {},
+            "dateAdded": "2026-05-12T03:25:49Z",
+            "dateModified": "2026-05-14T02:13:49Z"
+        }
+    },
+    {
+        "key": "R9YCCWWJ",
+        "version": 14518,
+        "library": {
+            "type": "user",
+            "id": 8591506,
+            "name": "我的文库",
+            "links": {
+                "self": {
+                    "href": "http://localhost:23119/api/users/8591506",
+                    "type": "application/json"
+                },
+                "alternate": {
+                    "href": "https://www.zotero.org/users/8591506",
+                    "type": "text/html"
+                }
+            }
+        },
+        "links": {
+            "self": {
+                "href": "http://localhost:23119/api/users/8591506/items/R9YCCWWJ",
+                "type": "application/json"
+            },
+            "alternate": {
+                "href": "https://www.zotero.org/users/8591506/items/R9YCCWWJ",
+                "type": "text/html"
+            },
+            "up": {
+                "href": "http://localhost:23119/api/users/8591506/items/PFTBNLU8",
+                "type": "application/json"
+            },
+            "enclosure": {
+                "href": "file:///E:/Zotero/storage/R9YCCWWJ/Ediger%20-%202017%20-%20Perspective%20Highly%20stable%20vapor-deposited%20glasses.pdf",
+                "type": "application/pdf",
+                "title": "Ediger - 2017 - Perspective Highly stable vapor-deposited glasses.pdf",
+                "length": 4173436
+            }
+        },
+        "meta": {
+            "numChildren": 0
+        },
+        "data": {
+            "key": "R9YCCWWJ",
+            "version": 14518,
+            "itemType": "attachment",
+            "title": "已提交版本",
+            "url": "https://www.osti.gov/servlets/purl/1434038",
+            "accessDate": "2026-05-12T03:41:40Z",
+            "parentItem": "PFTBNLU8",
+            "linkMode": "imported_url",
+            "contentType": "application/pdf",
+            "charset": "",
+            "filename": "Ediger - 2017 - Perspective Highly stable vapor-deposited glasses.pdf",
+            "tags": [],
+            "relations": {},
+            "dateAdded": "2026-05-12T03:41:40Z",
+            "dateModified": "2026-05-14T02:13:42Z"
+        }
+    },
+    {
+        "key": "DSBFH57H",
+        "version": 14518,
+        "library": {
+            "type": "user",
+            "id": 8591506,
+            "name": "我的文库",
+            "links": {
+                "self": {
+                    "href": "http://localhost:23119/api/users/8591506",
+                    "type": "application/json"
+                },
+                "alternate": {
+                    "href": "https://www.zotero.org/users/8591506",
+                    "type": "text/html"
+                }
+            }
+        },
+        "links": {
+            "self": {
+                "href": "http://localhost:23119/api/users/8591506/items/DSBFH57H",
+                "type": "application/json"
+            },
+            "alternate": {
+                "href": "https://www.zotero.org/users/8591506/items/DSBFH57H",
+                "type": "text/html"
+            },
+            "up": {
+                "href": "http://localhost:23119/api/users/8591506/items/PFTBNLU8",
+                "type": "application/json"
+            },
+            "enclosure": {
+                "href": "file:///E:/Zotero/storage/DSBFH57H/Ediger%20-%202017%20-%20Perspective%20Highly%20stable%20vapor-deposited%20glasses.pdf",
+                "type": "application/pdf",
+                "title": "Ediger - 2017 - Perspective Highly stable vapor-deposited glasses.pdf",
+                "length": 4173436
+            }
+        },
+        "meta": {
+            "numChildren": 0
+        },
+        "data": {
+            "key": "DSBFH57H",
+            "version": 14518,
+            "itemType": "attachment",
+            "title": "已提交版本",
+            "url": "https://www.osti.gov/servlets/purl/1434038",
+            "accessDate": "2026-05-12T04:17:00Z",
+            "parentItem": "PFTBNLU8",
+            "linkMode": "imported_url",
+            "contentType": "application/pdf",
+            "charset": "",
+            "filename": "Ediger - 2017 - Perspective Highly stable vapor-deposited glasses.pdf",
+            "tags": [],
+            "relations": {},
+            "dateAdded": "2026-05-12T04:17:00Z",
+            "dateModified": "2026-05-14T02:13:42Z"
+        }
+    },
+    {
+        "key": "KH64VV6N",
+        "version": 14518,
+        "library": {
+            "type": "user",
+            "id": 8591506,
+            "name": "我的文库",
+            "links": {
+                "self": {
+                    "href": "http://localhost:23119/api/users/8591506",
+                    "type": "application/json"
+                },
+                "alternate": {
+                    "href": "https://www.zotero.org/users/8591506",
+                    "type": "text/html"
+                }
+            }
+        },
+        "links": {
+            "self": {
+                "href": "http://localhost:23119/api/users/8591506/items/KH64VV6N",
+                "type": "application/json"
+            },
+            "alternate": {
+                "href": "https://www.zotero.org/users/8591506/items/KH64VV6N",
+                "type": "text/html"
+            },
+            "up": {
+                "href": "http://localhost:23119/api/users/8591506/items/PFTBNLU8",
+                "type": "application/json"
+            },
+            "enclosure": {
+                "href": "file:///E:/Zotero/storage/KH64VV6N/Ediger%20-%202017%20-%20Perspective%20Highly%20stable%20vapor-deposited%20glasses.pdf",
+                "type": "application/pdf",
+                "title": "Ediger - 2017 - Perspective Highly stable vapor-deposited glasses.pdf",
+                "length": 4173436
+            }
+        },
+        "meta": {
+            "numChildren": 0
+        },
+        "data": {
+            "key": "KH64VV6N",
+            "version": 14518,
+            "itemType": "attachment",
+            "title": "已提交版本",
+            "url": "https://www.osti.gov/servlets/purl/1434038",
+            "accessDate": "2026-05-12T04:41:36Z",
+            "parentItem": "PFTBNLU8",
+            "linkMode": "imported_url",
+            "contentType": "application/pdf",
+            "charset": "",
+            "filename": "Ediger - 2017 - Perspective Highly stable vapor-deposited glasses.pdf",
+            "tags": [],
+            "relations": {},
+            "dateAdded": "2026-05-12T04:41:36Z",
+            "dateModified": "2026-05-14T02:13:42Z"
+        }
+    },
+    {
+        "key": "YDW32B5R",
+        "version": 14463,
+        "library": {
+            "type": "user",
+            "id": 8591506,
+            "name": "我的文库",
+            "links": {
+                "self": {
+                    "href": "http://localhost:23119/api/users/8591506",
+                    "type": "application/json"
+                },
+                "alternate": {
+                    "href": "https://www.zotero.org/users/8591506",
+                    "type": "text/html"
+                }
+            }
+        },
+        "links": {
+            "self": {
+                "href": "http://localhost:23119/api/users/8591506/items/YDW32B5R",
+                "type": "application/json"
+            },
+            "alternate": {
+                "href": "https://www.zotero.org/users/8591506/items/YDW32B5R",
+                "type": "text/html"
+            },
+            "up": {
+                "href": "http://localhost:23119/api/users/8591506/items/JPCT25DX",
+                "type": "application/json"
+            },
+            "enclosure": {
+                "href": "file:///E:/Zotero/storage/YDW32B5R/Lunkenheimer%20%E7%AD%89%20-%202026%20-%20Two-thirds%20rule%20of%20glass%20physics%20implies%20universalities%20in%20crystal%20melting.pdf",
+                "type": "application/pdf",
+                "title": "Lunkenheimer 等 - 2026 - Two-thirds rule of glass physics implies universalities in crystal melting.pdf",
+                "length": 2035349
+            }
+        },
+        "meta": {
+            "numChildren": 0
+        },
+        "data": {
+            "key": "YDW32B5R",
+            "version": 14463,
+            "itemType": "attachment",
+            "title": "已提交版本",
+            "url": "https://arxiv.org/pdf/2511.21368",
+            "accessDate": "2026-05-12T07:35:11Z",
+            "parentItem": "JPCT25DX",
+            "linkMode": "imported_url",
+            "contentType": "application/pdf",
+            "charset": "",
+            "filename": "Lunkenheimer 等 - 2026 - Two-thirds rule of glass physics implies universalities in crystal melting.pdf",
+            "tags": [],
+            "relations": {},
+            "dateAdded": "2026-05-12T07:35:11Z",
+            "dateModified": "2026-05-12T07:35:11Z"
+        }
+    },
+    {
+        "key": "JPCT25DX",
+        "version": 14463,
+        "library": {
+            "type": "user",
+            "id": 8591506,
+            "name": "我的文库",
+            "links": {
+                "self": {
+                    "href": "http://localhost:23119/api/users/8591506",
+                    "type": "application/json"
+                },
+                "alternate": {
+                    "href": "https://www.zotero.org/users/8591506",
+                    "type": "text/html"
+                }
+            }
+        },
+        "links": {
+            "self": {
+                "href": "http://localhost:23119/api/users/8591506/items/JPCT25DX",
+                "type": "application/json"
+            },
+            "alternate": {
+                "href": "https://www.zotero.org/users/8591506/items/JPCT25DX",
+                "type": "text/html"
+            },
+            "attachment": {
+                "href": "http://localhost:23119/api/users/8591506/items/YDW32B5R",
+                "type": "application/json",
+                "attachmentType": "application/pdf",
+                "attachmentSize": 2035349
+            }
+        },
+        "meta": {
+            "creatorSummary": "Lunkenheimer 等",
+            "parsedDate": "2026-02-06",
+            "numChildren": 1
+        },
+        "data": {
+            "key": "JPCT25DX",
+            "version": 14463,
+            "itemType": "journalArticle",
+            "title": "Two-thirds rule of glass physics implies universalities in crystal melting",
+            "date": "2026-2-6",
+            "language": "en",
+            "libraryCatalog": "DOI.org (Crossref)",
+            "url": "https://link.aps.org/doi/10.1103/k3sc-4wtt",
+            "accessDate": "2026-05-12T07:35:08Z",
+            "volume": "113",
+            "pages": "054108",
+            "publicationTitle": "Physical Review B",
+            "DOI": "10.1103/k3sc-4wtt",
+            "issue": "5",
+            "journalAbbreviation": "Phys. Rev. B",
+            "ISSN": "2469-9950, 2469-9969",
+            "creators": [
+                {
+                    "firstName": "Peter",
+                    "lastName": "Lunkenheimer",
+                    "creatorType": "author"
+                },
+                {
+                    "firstName": "Konrad",
+                    "lastName": "Samwer",
+                    "creatorType": "author"
+                },
+                {
+                    "firstName": "Alois",
+                    "lastName": "Loidl",
+                    "creatorType": "author"
+                }
+            ],
+            "tags": [],
+            "collections": [
+                "5SF4CELF"
+            ],
+            "relations": {},
+            "dateAdded": "2026-05-12T07:35:08Z",
+            "dateModified": "2026-05-12T07:35:08Z"
+        }
+    },
+    {
+        "key": "3ZEQAZJ4",
+        "version": 14440,
+        "library": {
+            "type": "user",
+            "id": 8591506,
+            "name": "我的文库",
+            "links": {
+                "self": {
+                    "href": "http://localhost:23119/api/users/8591506",
+                    "type": "application/json"
+                },
+                "alternate": {
+                    "href": "https://www.zotero.org/users/8591506",
+                    "type": "text/html"
+                }
+            }
+        },
+        "links": {
+            "self": {
+                "href": "http://localhost:23119/api/users/8591506/items/3ZEQAZJ4",
+                "type": "application/json"
+            },
+            "alternate": {
+                "href": "https://www.zotero.org/users/8591506/items/3ZEQAZJ4",
+                "type": "text/html"
+            },
+            "up": {
+                "href": "http://localhost:23119/api/users/8591506/items/TCATZ85X",
+                "type": "application/json"
+            },
+            "enclosure": {
+                "href": "file:///E:/Zotero/storage/3ZEQAZJ4/Wang%20-%202018%20-%20Preamble%20for%20the%20special%20issue%20of%20amorphous%20materials.pdf",
+                "type": "application/pdf",
+                "title": "Wang - 2018 - Preamble for the special issue of amorphous materials.pdf",
+                "length": 340517
+            }
+        },
+        "meta": {
+            "numChildren": 0
+        },
+        "data": {
+            "key": "3ZEQAZJ4",
+            "version": 14440,
+            "itemType": "attachment",
+            "title": "全文",
+            "url": "https://link.springer.com/content/pdf/10.1007/s42243-018-0099-y.pdf",
+            "accessDate": "2026-05-12T06:47:50Z",
+            "parentItem": "TCATZ85X",
+            "linkMode": "imported_url",
+            "contentType": "application/pdf",
+            "charset": "",
+            "filename": "Wang - 2018 - Preamble for the special issue of amorphous materials.pdf",
+            "tags": [],
+            "relations": {},
+            "dateAdded": "2026-05-12T06:47:50Z",
+            "dateModified": "2026-05-12T06:47:50Z"
+        }
+    },
+    {
+        "key": "2APB4STY",
+        "version": 15220,
+        "library": {
+            "type": "user",
+            "id": 8591506,
+            "name": "我的文库",
+            "links": {
+                "self": {
+                    "href": "http://localhost:23119/api/users/8591506",
+                    "type": "application/json"
+                },
+                "alternate": {
+                    "href": "https://www.zotero.org/users/8591506",
+                    "type": "text/html"
+                }
+            }
+        },
+        "links": {
+            "self": {
+                "href": "http://localhost:23119/api/users/8591506/items/2APB4STY",
+                "type": "application/json"
+            },
+            "alternate": {
+                "href": "https://www.zotero.org/users/8591506/items/2APB4STY",
+                "type": "text/html"
+            },
+            "up": {
+                "href": "http://localhost:23119/api/users/8591506/items/FBRHFQXN",
+                "type": "application/json"
+            },
+            "enclosure": {
+                "href": "file:///E:/Zotero/storage/2APB4STY/Royall%20%E7%AD%89%20-%202018%20-%20The%20race%20to%20the%20bottom%20approaching%20the%20ideal%20glass.pdf",
+                "type": "application/pdf",
+                "title": "Royall 等 - 2018 - The race to the bottom approaching the ideal glass.pdf",
+                "length": 7882163
+            }
+        },
+        "meta": {
+            "numChildren": 0
+        },
+        "data": {
+            "key": "2APB4STY",
+            "version": 15220,
+            "itemType": "attachment",
+            "title": "已提交版本",
+            "url": "https://arxiv.org/pdf/1711.04739",
+            "accessDate": "2026-05-12T03:06:01Z",
+            "parentItem": "FBRHFQXN",
+            "linkMode": "imported_url",
+            "contentType": "application/pdf",
+            "charset": "",
+            "filename": "Royall 等 - 2018 - The race to the bottom approaching the ideal glass.pdf",
+            "mtime": 1778555161817,
+            "md5": "0c851f112c382b9c816532793d0c7ec9",
+            "tags": [],
+            "relations": {},
+            "dateAdded": "2026-05-12T03:06:01Z",
+            "dateModified": "2026-05-12T04:45:05Z"
+        }
+    },
+    {
+        "key": "BESAGFGB",
+        "version": 14363,
+        "library": {
+            "type": "user",
+            "id": 8591506,
+            "name": "我的文库",
+            "links": {
+                "self": {
+                    "href": "http://localhost:23119/api/users/8591506",
+                    "type": "application/json"
+                },
+                "alternate": {
+                    "href": "https://www.zotero.org/users/8591506",
+                    "type": "text/html"
+                }
+            }
+        },
+        "links": {
+            "self": {
+                "href": "http://localhost:23119/api/users/8591506/items/BESAGFGB",
+                "type": "application/json"
+            },
+            "alternate": {
+                "href": "https://www.zotero.org/users/8591506/items/BESAGFGB",
+                "type": "text/html"
+            },
+            "up": {
+                "href": "http://localhost:23119/api/users/8591506/items/3L4SQLXD",
+                "type": "application/json"
+            },
+            "enclosure": {
+                "href": "file:///E:/Zotero/storage/BESAGFGB/Rodriguez-Tinoco%20%E7%AD%89%20-%202022%20-%20Ultrastable%20glasses%20new%20perspectives%20for%20an%20old%20problem.pdf",
+                "type": "application/pdf",
+                "title": "Rodriguez-Tinoco 等 - 2022 - Ultrastable glasses new perspectives for an old problem.pdf",
+                "length": 5190838
+            }
+        },
+        "meta": {
+            "numChildren": 0
+        },
+        "data": {
+            "key": "BESAGFGB",
+            "version": 14363,
+            "itemType": "attachment",
+            "title": "全文",
+            "url": "https://link.springer.com/content/pdf/10.1007/s40766-022-00029-y.pdf",
+            "accessDate": "2026-05-11T15:31:01Z",
+            "parentItem": "3L4SQLXD",
+            "linkMode": "imported_url",
+            "contentType": "application/pdf",
+            "charset": "",
+            "filename": "Rodriguez-Tinoco 等 - 2022 - Ultrastable glasses new perspectives for an old problem.pdf",
+            "tags": [],
+            "relations": {},
+            "dateAdded": "2026-05-11T15:31:01Z",
+            "dateModified": "2026-05-12T04:45:03Z"
+        }
+    },
+    {
+        "key": "MEGS266R",
+        "version": 14363,
+        "library": {
+            "type": "user",
+            "id": 8591506,
+            "name": "我的文库",
+            "links": {
+                "self": {
+                    "href": "http://localhost:23119/api/users/8591506",
+                    "type": "application/json"
+                },
+                "alternate": {
+                    "href": "https://www.zotero.org/users/8591506",
+                    "type": "text/html"
+                }
+            }
+        },
+        "links": {
+            "self": {
+                "href": "http://localhost:23119/api/users/8591506/items/MEGS266R",
+                "type": "application/json"
+            },
+            "alternate": {
+                "href": "https://www.zotero.org/users/8591506/items/MEGS266R",
+                "type": "text/html"
+            },
+            "up": {
+                "href": "http://localhost:23119/api/users/8591506/items/3L4SQLXD",
+                "type": "application/json"
+            },
+            "enclosure": {
+                "href": "file:///E:/Zotero/storage/MEGS266R/Rodriguez-Tinoco%20%E7%AD%89%20-%202022%20-%20Ultrastable%20glasses%20new%20perspectives%20for%20an%20old%20problem.pdf",
+                "type": "application/pdf",
+                "title": "Rodriguez-Tinoco 等 - 2022 - Ultrastable glasses new perspectives for an old problem.pdf",
+                "length": 5190838
+            }
+        },
+        "meta": {
+            "numChildren": 0
+        },
+        "data": {
+            "key": "MEGS266R",
+            "version": 14363,
+            "itemType": "attachment",
+            "title": "全文",
+            "url": "https://link.springer.com/content/pdf/10.1007/s40766-022-00029-y.pdf",
+            "accessDate": "2026-05-11T15:50:07Z",
+            "parentItem": "3L4SQLXD",
+            "linkMode": "imported_url",
+            "contentType": "application/pdf",
+            "charset": "",
+            "filename": "Rodriguez-Tinoco 等 - 2022 - Ultrastable glasses new perspectives for an old problem.pdf",
+            "tags": [],
+            "relations": {},
+            "dateAdded": "2026-05-11T15:50:07Z",
+            "dateModified": "2026-05-12T04:45:03Z"
+        }
+    },
+    {
+        "key": "BYR7AFRA",
+        "version": 14370,
+        "library": {
+            "type": "user",
+            "id": 8591506,
+            "name": "我的文库",
+            "links": {
+                "self": {
+                    "href": "http://localhost:23119/api/users/8591506",
+                    "type": "application/json"
+                },
+                "alternate": {
+                    "href": "https://www.zotero.org/users/8591506",
+                    "type": "text/html"
+                }
+            }
+        },
+        "links": {
+            "self": {
+                "href": "http://localhost:23119/api/users/8591506/items/BYR7AFRA",
+                "type": "application/json"
+            },
+            "alternate": {
+                "href": "https://www.zotero.org/users/8591506/items/BYR7AFRA",
+                "type": "text/html"
+            },
+            "up": {
+                "href": "http://localhost:23119/api/users/8591506/items/3L4SQLXD",
+                "type": "application/json"
+            },
+            "enclosure": {
+                "href": "file:///E:/Zotero/storage/BYR7AFRA/Rodriguez-Tinoco%20%E7%AD%89%20-%202022%20-%20Ultrastable%20glasses%20new%20perspectives%20for%20an%20old%20problem.pdf",
+                "type": "application/pdf",
+                "title": "Rodriguez-Tinoco 等 - 2022 - Ultrastable glasses new perspectives for an old problem.pdf",
+                "length": 5190838
+            }
+        },
+        "meta": {
+            "numChildren": 0
+        },
+        "data": {
+            "key": "BYR7AFRA",
+            "version": 14370,
+            "itemType": "attachment",
+            "title": "全文",
+            "url": "https://link.springer.com/content/pdf/10.1007/s40766-022-00029-y.pdf",
+            "accessDate": "2026-05-12T03:05:40Z",
+            "parentItem": "3L4SQLXD",
+            "linkMode": "imported_url",
+            "contentType": "application/pdf",
+            "charset": "",
+            "filename": "Rodriguez-Tinoco 等 - 2022 - Ultrastable glasses new perspectives for an old problem.pdf",
+            "tags": [],
+            "relations": {},
+            "dateAdded": "2026-05-12T03:05:40Z",
+            "dateModified": "2026-05-12T04:45:03Z"
+        }
+    },
+    {
+        "key": "TZWRZXQL",
+        "version": 14236,
+        "library": {
+            "type": "user",
+            "id": 8591506,
+            "name": "我的文库",
+            "links": {
+                "self": {
+                    "href": "http://localhost:23119/api/users/8591506",
+                    "type": "application/json"
+                },
+                "alternate": {
+                    "href": "https://www.zotero.org/users/8591506",
+                    "type": "text/html"
+                }
+            }
+        },
+        "links": {
+            "self": {
+                "href": "http://localhost:23119/api/users/8591506/items/TZWRZXQL",
+                "type": "application/json"
+            },
+            "alternate": {
+                "href": "https://www.zotero.org/users/8591506/items/TZWRZXQL",
+                "type": "text/html"
+            },
+            "up": {
+                "href": "http://localhost:23119/api/users/8591506/items/2IXUB85Z",
+                "type": "application/json"
+            },
+            "enclosure": {
+                "href": "file:///E:/Zotero/storage/TZWRZXQL/Qian%20%E7%AD%89%20-%202019%20-%20Glass%20Transition%20Phenomenon%20for%20Conjugated%20Polymers.pdf",
+                "type": "application/pdf",
+                "title": "Qian 等 - 2019 - Glass Transition Phenomenon for Conjugated Polymers.pdf",
+                "length": 2438140
+            }
+        },
+        "meta": {
+            "numChildren": 0
+        },
+        "data": {
+            "key": "TZWRZXQL",
+            "version": 14236,
+            "itemType": "attachment",
+            "title": "已提交版本",
+            "url": "https://www.osti.gov/servlets/purl/1657243",
+            "accessDate": "2026-05-12T03:40:35Z",
+            "parentItem": "2IXUB85Z",
+            "linkMode": "imported_url",
+            "contentType": "application/pdf",
+            "charset": "",
+            "filename": "Qian 等 - 2019 - Glass Transition Phenomenon for Conjugated Polymers.pdf",
+            "tags": [],
+            "relations": {},
+            "dateAdded": "2026-05-12T03:40:35Z",
+            "dateModified": "2026-05-12T03:40:35Z"
+        }
+    },
+    {
+        "key": "J5TJG2LT",
+        "version": 14234,
+        "library": {
+            "type": "user",
+            "id": 8591506,
+            "name": "我的文库",
+            "links": {
+                "self": {
+                    "href": "http://localhost:23119/api/users/8591506",
+                    "type": "application/json"
+                },
+                "alternate": {
+                    "href": "https://www.zotero.org/users/8591506",
+                    "type": "text/html"
+                }
+            }
+        },
+        "links": {
+            "self": {
+                "href": "http://localhost:23119/api/users/8591506/items/J5TJG2LT",
+                "type": "application/json"
+            },
+            "alternate": {
+                "href": "https://www.zotero.org/users/8591506/items/J5TJG2LT",
+                "type": "text/html"
+            },
+            "up": {
+                "href": "http://localhost:23119/api/users/8591506/items/PFTBNLU8",
+                "type": "application/json"
+            },
+            "enclosure": {
+                "href": "file:///E:/Zotero/storage/J5TJG2LT/Ediger%20-%202017%20-%20Perspective%20Highly%20stable%20vapor-deposited%20glasses.pdf",
+                "type": "application/pdf",
+                "title": "Ediger - 2017 - Perspective Highly stable vapor-deposited glasses.pdf",
+                "length": 4173436
+            }
+        },
+        "meta": {
+            "numChildren": 0
+        },
+        "data": {
+            "key": "J5TJG2LT",
+            "version": 14234,
+            "itemType": "attachment",
+            "title": "已提交版本",
+            "url": "https://www.osti.gov/servlets/purl/1434038",
+            "accessDate": "2026-05-12T03:38:49Z",
+            "parentItem": "PFTBNLU8",
+            "linkMode": "imported_url",
+            "contentType": "application/pdf",
+            "charset": "",
+            "filename": "Ediger - 2017 - Perspective Highly stable vapor-deposited glasses.pdf",
+            "tags": [],
+            "relations": {},
+            "dateAdded": "2026-05-12T03:38:49Z",
+            "dateModified": "2026-05-12T03:38:49Z"
+        }
+    },
+    {
+        "key": "JKIYH45U",
+        "version": 14142,
+        "library": {
+            "type": "user",
+            "id": 8591506,
+            "name": "我的文库",
+            "links": {
+                "self": {
+                    "href": "http://localhost:23119/api/users/8591506",
+                    "type": "application/json"
+                },
+                "alternate": {
+                    "href": "https://www.zotero.org/users/8591506",
+                    "type": "text/html"
+                }
+            }
+        },
+        "links": {
+            "self": {
+                "href": "http://localhost:23119/api/users/8591506/items/JKIYH45U",
+                "type": "application/json"
+            },
+            "alternate": {
+                "href": "https://www.zotero.org/users/8591506/items/JKIYH45U",
+                "type": "text/html"
+            },
+            "up": {
+                "href": "http://localhost:23119/api/users/8591506/items/688EC797",
+                "type": "application/json"
+            },
+            "enclosure": {
+                "href": "file:///E:/Zotero/storage/JKIYH45U/Monnier%20%E7%AD%89%20-%202021%20-%20Reaching%20the%20Ideal%20Glass%20in%20Polymer%20Spheres%20Thermodynamics%20and%20Vibrational%20Density%20of%20States.pdf",
+                "type": "application/pdf",
+                "title": "Monnier 等 - 2021 - Reaching the Ideal Glass in Polymer Spheres Thermodynamics and Vibrational Density of States.pdf",
+                "length": 1384400
+            }
+        },
+        "meta": {
+            "numChildren": 0
+        },
+        "data": {
+            "key": "JKIYH45U",
+            "version": 14142,
+            "itemType": "attachment",
+            "title": "Full Text PDF",
+            "url": "https://digital.csic.es/bitstream/10261/253147/1/reachingstate.pdf",
+            "accessDate": "2026-05-11T15:51:41Z",
+            "parentItem": "688EC797",
+            "linkMode": "imported_url",
+            "contentType": "application/pdf",
+            "charset": "",
+            "filename": "Monnier 等 - 2021 - Reaching the Ideal Glass in Polymer Spheres Thermodynamics and Vibrational Density of States.pdf",
+            "tags": [],
+            "relations": {},
+            "dateAdded": "2026-05-11T15:51:41Z",
+            "dateModified": "2026-05-11T15:51:41Z"
+        }
+    },
+    {
+        "key": "5VB9M34D",
+        "version": 14116,
+        "library": {
+            "type": "user",
+            "id": 8591506,
+            "name": "我的文库",
+            "links": {
+                "self": {
+                    "href": "http://localhost:23119/api/users/8591506",
+                    "type": "application/json"
+                },
+                "alternate": {
+                    "href": "https://www.zotero.org/users/8591506",
+                    "type": "text/html"
+                }
+            }
+        },
+        "links": {
+            "self": {
+                "href": "http://localhost:23119/api/users/8591506/items/5VB9M34D",
+                "type": "application/json"
+            },
+            "alternate": {
+                "href": "https://www.zotero.org/users/8591506/items/5VB9M34D",
+                "type": "text/html"
+            },
+            "up": {
+                "href": "http://localhost:23119/api/users/8591506/items/P57VXIWR",
+                "type": "application/json"
+            },
+            "enclosure": {
+                "href": "file:///E:/Zotero/storage/5VB9M34D/Pappu%20%E7%AD%89%20-%202023%20-%20Phase%20Transitions%20of%20Associative%20Biomacromolecules.pdf",
+                "type": "application/pdf",
+                "title": "Pappu 等 - 2023 - Phase Transitions of Associative Biomacromolecules.pdf",
+                "length": 7936254
+            }
+        },
+        "meta": {
+            "numChildren": 0
+        },
+        "data": {
+            "key": "5VB9M34D",
+            "version": 14116,
+            "itemType": "attachment",
+            "title": "Full Text PDF",
+            "url": "https://pubs.acs.org/doi/pdf/10.1021/acs.chemrev.2c00814",
+            "accessDate": "2026-05-11T15:49:54Z",
+            "parentItem": "P57VXIWR",
+            "linkMode": "imported_url",
+            "contentType": "application/pdf",
+            "charset": "",
+            "filename": "Pappu 等 - 2023 - Phase Transitions of Associative Biomacromolecules.pdf",
+            "tags": [],
+            "relations": {},
+            "dateAdded": "2026-05-11T15:49:54Z",
+            "dateModified": "2026-05-11T15:49:54Z"
+        }
+    },
+    {
+        "key": "JEKQ3MI9",
+        "version": 13726,
+        "library": {
+            "type": "user",
+            "id": 8591506,
+            "name": "我的文库",
+            "links": {
+                "self": {
+                    "href": "http://localhost:23119/api/users/8591506",
+                    "type": "application/json"
+                },
+                "alternate": {
+                    "href": "https://www.zotero.org/users/8591506",
+                    "type": "text/html"
+                }
+            }
+        },
+        "links": {
+            "self": {
+                "href": "http://localhost:23119/api/users/8591506/items/JEKQ3MI9",
+                "type": "application/json"
+            },
+            "alternate": {
+                "href": "https://www.zotero.org/users/8591506/items/JEKQ3MI9",
+                "type": "text/html"
+            },
+            "up": {
+                "href": "http://localhost:23119/api/users/8591506/items/FBRHFQXN",
+                "type": "application/json"
+            },
+            "enclosure": {
+                "href": "file:///E:/Zotero/storage/JEKQ3MI9/Royall%20%E7%AD%89%20-%202018%20-%20The%20race%20to%20the%20bottom%20approaching%20the%20ideal%20glass.pdf",
+                "type": "application/pdf",
+                "title": "Royall 等 - 2018 - The race to the bottom approaching the ideal glass.pdf",
+                "length": 7882163
+            }
+        },
+        "meta": {
+            "numChildren": 0
+        },
+        "data": {
+            "key": "JEKQ3MI9",
+            "version": 13726,
+            "itemType": "attachment",
+            "title": "已提交版本",
+            "url": "https://arxiv.org/pdf/1711.04739",
+            "accessDate": "2026-04-27T13:14:30Z",
+            "parentItem": "FBRHFQXN",
+            "linkMode": "imported_url",
+            "contentType": "application/pdf",
+            "charset": "",
+            "filename": "Royall 等 - 2018 - The race to the bottom approaching the ideal glass.pdf",
+            "tags": [],
+            "relations": {},
+            "dateAdded": "2026-04-27T13:14:30Z",
+            "dateModified": "2026-04-27T13:14:30Z"
+        }
+    },
+    {
+        "key": "AG8CJUHW",
+        "version": 13724,
+        "library": {
+            "type": "user",
+            "id": 8591506,
+            "name": "我的文库",
+            "links": {
+                "self": {
+                    "href": "http://localhost:23119/api/users/8591506",
+                    "type": "application/json"
+                },
+                "alternate": {
+                    "href": "https://www.zotero.org/users/8591506",
+                    "type": "text/html"
+                }
+            }
+        },
+        "links": {
+            "self": {
+                "href": "http://localhost:23119/api/users/8591506/items/AG8CJUHW",
+                "type": "application/json"
+            },
+            "alternate": {
+                "href": "https://www.zotero.org/users/8591506/items/AG8CJUHW",
+                "type": "text/html"
+            },
+            "up": {
+                "href": "http://localhost:23119/api/users/8591506/items/RA6YWBUF",
+                "type": "application/json"
+            },
+            "enclosure": {
+                "href": "file:///E:/Zotero/storage/AG8CJUHW/Yoon%E5%92%8CMcKenna%20-%202018%20-%20Testing%20the%20paradigm%20of%20an%20ideal%20glass%20transition%20Dynamics%20of%20an%20ultrastable%20polymeric%20glass.pdf",
+                "type": "application/pdf",
+                "title": "Yoon和McKenna - 2018 - Testing the paradigm of an ideal glass transition Dynamics of an ultrastable polymeric glass.pdf",
+                "length": 1090784
+            }
+        },
+        "meta": {
+            "numChildren": 0
+        },
+        "data": {
+            "key": "AG8CJUHW",
+            "version": 13724,
+            "itemType": "attachment",
+            "title": "Full Text PDF",
+            "url": "https://ttu-ir.tdl.org/bitstreams/1e3a39dc-fdad-41e9-b657-0edb41c4d08b/download",
+            "accessDate": "2026-04-27T13:14:21Z",
+            "parentItem": "RA6YWBUF",
+            "linkMode": "imported_url",
+            "contentType": "application/pdf",
+            "charset": "",
+            "filename": "Yoon和McKenna - 2018 - Testing the paradigm of an ideal glass transition Dynamics of an ultrastable polymeric glass.pdf",
+            "tags": [],
+            "relations": {},
+            "dateAdded": "2026-04-27T13:14:21Z",
+            "dateModified": "2026-04-27T13:14:21Z"
+        }
+    },
+    {
+        "key": "67UCEFRU",
+        "version": 13709,
+        "library": {
+            "type": "user",
+            "id": 8591506,
+            "name": "我的文库",
+            "links": {
+                "self": {
+                    "href": "http://localhost:23119/api/users/8591506",
+                    "type": "application/json"
+                },
+                "alternate": {
+                    "href": "https://www.zotero.org/users/8591506",
+                    "type": "text/html"
+                }
+            }
+        },
+        "links": {
+            "self": {
+                "href": "http://localhost:23119/api/users/8591506/items/67UCEFRU",
+                "type": "application/json"
+            },
+            "alternate": {
+                "href": "https://www.zotero.org/users/8591506/items/67UCEFRU",
+                "type": "text/html"
+            },
+            "up": {
+                "href": "http://localhost:23119/api/users/8591506/items/3L4SQLXD",
+                "type": "application/json"
+            },
+            "enclosure": {
+                "href": "file:///E:/Zotero/storage/67UCEFRU/Rodriguez-Tinoco%20%E7%AD%89%20-%202022%20-%20Ultrastable%20glasses%20new%20perspectives%20for%20an%20old%20problem.pdf",
+                "type": "application/pdf",
+                "title": "Rodriguez-Tinoco 等 - 2022 - Ultrastable glasses new perspectives for an old problem.pdf",
+                "length": 5190838
+            }
+        },
+        "meta": {
+            "numChildren": 0
+        },
+        "data": {
+            "key": "67UCEFRU",
+            "version": 13709,
+            "itemType": "attachment",
+            "title": "全文",
+            "url": "https://link.springer.com/content/pdf/10.1007/s40766-022-00029-y.pdf",
+            "accessDate": "2026-04-27T13:11:21Z",
+            "parentItem": "3L4SQLXD",
+            "linkMode": "imported_url",
+            "contentType": "application/pdf",
+            "charset": "",
+            "filename": "Rodriguez-Tinoco 等 - 2022 - Ultrastable glasses new perspectives for an old problem.pdf",
+            "tags": [],
+            "relations": {},
+            "dateAdded": "2026-04-27T13:11:21Z",
+            "dateModified": "2026-04-27T13:11:21Z"
+        }
+    },
+    {
+        "key": "RNDPN2UY",
+        "version": 13433,
+        "library": {
+            "type": "user",
+            "id": 8591506,
+            "name": "我的文库",
+            "links": {
+                "self": {
+                    "href": "http://localhost:23119/api/users/8591506",
+                    "type": "application/json"
+                },
+                "alternate": {
+                    "href": "https://www.zotero.org/users/8591506",
+                    "type": "text/html"
+                }
+            }
+        },
+        "links": {
+            "self": {
+                "href": "http://localhost:23119/api/users/8591506/items/RNDPN2UY",
+                "type": "application/json"
+            },
+            "alternate": {
+                "href": "https://www.zotero.org/users/8591506/items/RNDPN2UY",
+                "type": "text/html"
+            },
+            "up": {
+                "href": "http://localhost:23119/api/users/8591506/items/A5WQ3UDR",
+                "type": "application/json"
+            },
+            "enclosure": {
+                "href": "file:///E:/Zotero/storage/RNDPN2UY/Angell%20-%201995%20-%20Formation%20of%20Glasses%20from%20Liquids%20and%20Biopolymers.pdf",
+                "type": "application/pdf",
+                "title": "Angell - 1995 - Formation of Glasses from Liquids and Biopolymers.pdf",
+                "length": 3578234
+            }
+        },
+        "meta": {
+            "numChildren": 0
+        },
+        "data": {
+            "key": "RNDPN2UY",
+            "version": 13433,
+            "itemType": "attachment",
+            "title": "PDF",
+            "parentItem": "A5WQ3UDR",
+            "linkMode": "imported_file",
+            "contentType": "application/pdf",
+            "charset": "",
+            "filename": "Angell - 1995 - Formation of Glasses from Liquids and Biopolymers.pdf",
+            "tags": [],
+            "relations": {},
+            "dateAdded": "2026-04-24T14:34:20Z",
+            "dateModified": "2026-04-24T14:34:53Z"
+        }
+    },
+    {
+        "key": "BZQA3R95",
+        "version": 13550,
+        "library": {
+            "type": "user",
+            "id": 8591506,
+            "name": "我的文库",
+            "links": {
+                "self": {
+                    "href": "http://localhost:23119/api/users/8591506",
+                    "type": "application/json"
+                },
+                "alternate": {
+                    "href": "https://www.zotero.org/users/8591506",
+                    "type": "text/html"
+                }
+            }
+        },
+        "links": {
+            "self": {
+                "href": "http://localhost:23119/api/users/8591506/items/BZQA3R95",
+                "type": "application/json"
+            },
+            "alternate": {
+                "href": "https://www.zotero.org/users/8591506/items/BZQA3R95",
+                "type": "text/html"
+            },
+            "up": {
+                "href": "http://localhost:23119/api/users/8591506/items/6LDANHB5",
+                "type": "application/json"
+            },
+            "enclosure": {
+                "href": "file:///E:/Zotero/storage/BZQA3R95/Goldstein%20-%201963%20-%20Some%20Thermodynamic%20Aspects%20of%20the%20Glass%20Transition%20Free%20Volume,%20Entropy,%20and%20Enthalpy%20Theories.pdf",
+                "type": "application/pdf",
+                "title": "Goldstein - 1963 - Some Thermodynamic Aspects of the Glass Transition Free Volume, Entropy, and Enthalpy Theories.pdf",
+                "length": 960965
+            }
+        },
+        "meta": {
+            "numChildren": 0
+        },
+        "data": {
+            "key": "BZQA3R95",
+            "version": 13550,
+            "itemType": "attachment",
+            "title": "PDF",
+            "parentItem": "6LDANHB5",
+            "linkMode": "imported_file",
+            "contentType": "application/pdf",
+            "charset": "",
+            "filename": "Goldstein - 1963 - Some Thermodynamic Aspects of the Glass Transition Free Volume, Entropy, and Enthalpy Theories.pdf",
+            "mtime": 1768316107984,
+            "md5": "582b6a48407a4cc663999e6548257390",
+            "tags": [],
+            "relations": {},
+            "dateAdded": "2026-04-24T14:34:17Z",
+            "dateModified": "2026-04-24T14:34:25Z"
+        }
+    },
+    {
+        "key": "GRX7HKUF",
+        "version": 13231,
+        "library": {
+            "type": "user",
+            "id": 8591506,
+            "name": "我的文库",
+            "links": {
+                "self": {
+                    "href": "http://localhost:23119/api/users/8591506",
+                    "type": "application/json"
+                },
+                "alternate": {
+                    "href": "https://www.zotero.org/users/8591506",
+                    "type": "text/html"
+                }
+            }
+        },
+        "links": {
+            "self": {
+                "href": "http://localhost:23119/api/users/8591506/items/GRX7HKUF",
+                "type": "application/json"
+            },
+            "alternate": {
+                "href": "https://www.zotero.org/users/8591506/items/GRX7HKUF",
+                "type": "text/html"
+            },
+            "up": {
+                "href": "http://localhost:23119/api/users/8591506/items/DQMVX8KP",
+                "type": "application/json"
+            },
+            "enclosure": {
+                "href": "file:///E:/Zotero/storage/GRX7HKUF/Nair%20%E7%AD%89%20-%202016%20-%20Process,%20structure,%20property%20and%20applications%20of%20metallic%20glasses.pdf",
+                "type": "application/pdf",
+                "title": "Nair 等 - 2016 - Process, structure, property and applications of metallic glasses.pdf",
+                "length": 1323899
+            }
+        },
+        "meta": {
+            "numChildren": 0
+        },
+        "data": {
+            "key": "GRX7HKUF",
+            "version": 13231,
+            "itemType": "attachment",
+            "title": "PDF",
+            "parentItem": "DQMVX8KP",
+            "linkMode": "imported_file",
+            "contentType": "application/pdf",
+            "charset": "",
+            "filename": "Nair 等 - 2016 - Process, structure, property and applications of metallic glasses.pdf",
+            "mtime": 1774515110299,
+            "md5": "16049498236a9f86adc4b258fdcec9cd",
+            "tags": [],
+            "relations": {
+                "dc:replaces": [
+                    "http://zotero.org/users/8591506/items/VQYH7THZ"
+                ]
+            },
+            "dateAdded": "2026-04-24T06:47:11Z",
+            "dateModified": "2026-04-24T14:30:54Z"
+        }
+    },
+    {
+        "key": "CMALIS4C",
+        "version": 13079,
+        "library": {
+            "type": "user",
+            "id": 8591506,
+            "name": "我的文库",
+            "links": {
+                "self": {
+                    "href": "http://localhost:23119/api/users/8591506",
+                    "type": "application/json"
+                },
+                "alternate": {
+                    "href": "https://www.zotero.org/users/8591506",
+                    "type": "text/html"
+                }
+            }
+        },
+        "links": {
+            "self": {
+                "href": "http://localhost:23119/api/users/8591506/items/CMALIS4C",
+                "type": "application/json"
+            },
+            "alternate": {
+                "href": "https://www.zotero.org/users/8591506/items/CMALIS4C",
+                "type": "text/html"
+            },
+            "up": {
+                "href": "http://localhost:23119/api/users/8591506/items/PJ6BW7AK",
+                "type": "application/json"
+            },
+            "enclosure": {
+                "href": "file:///E:/Zotero/storage/CMALIS4C/Stachurski%20%E7%AD%89%20-%202021%20-%20An%20introdiction%20to%20metallic%20glasses%20and%20amorphous%20metals.pdf",
+                "type": "application/pdf",
+                "title": "Stachurski 等 - 2021 - An introdiction to metallic glasses and amorphous metals.pdf",
+                "length": 11289586
+            }
+        },
+        "meta": {
+            "numChildren": 0
+        },
+        "data": {
+            "key": "CMALIS4C",
+            "version": 13079,
+            "itemType": "attachment",
+            "title": "An Introduction to Metallic Glasses and Amorphous Metals (Zbigniew H. Stachurski, Gang Wang) (Z-Library)",
+            "parentItem": "PJ6BW7AK",
+            "linkMode": "imported_file",
+            "contentType": "application/pdf",
+            "charset": "",
+            "filename": "Stachurski 等 - 2021 - An introdiction to metallic glasses and amorphous metals.pdf",
+            "mtime": 1765939885432,
+            "md5": "169f05e616e11e6ec1dfca131fd903d1",
+            "tags": [],
+            "relations": {},
+            "dateAdded": "2026-04-24T06:48:51Z",
+            "dateModified": "2026-04-24T09:08:28Z"
+        }
+    },
+    {
+        "key": "DMSLDPUV",
+        "version": 13017,
+        "library": {
+            "type": "user",
+            "id": 8591506,
+            "name": "我的文库",
+            "links": {
+                "self": {
+                    "href": "http://localhost:23119/api/users/8591506",
+                    "type": "application/json"
+                },
+                "alternate": {
+                    "href": "https://www.zotero.org/users/8591506",
+                    "type": "text/html"
+                }
+            }
+        },
+        "links": {
+            "self": {
+                "href": "http://localhost:23119/api/users/8591506/items/DMSLDPUV",
+                "type": "application/json"
+            },
+            "alternate": {
+                "href": "https://www.zotero.org/users/8591506/items/DMSLDPUV",
+                "type": "text/html"
+            },
+            "up": {
+                "href": "http://localhost:23119/api/users/8591506/items/PJ6BW7AK",
+                "type": "application/json"
+            },
+            "enclosure": {
+                "href": "file:///E:/Zotero/storage/DMSLDPUV/Stachurski%20%E7%AD%89%20-%202021%20-%20An%20introdiction%20to%20metallic%20glasses%20and%20amorphous%20metals.pdf",
+                "type": "application/pdf",
+                "title": "Stachurski 等 - 2021 - An introdiction to metallic glasses and amorphous metals.pdf",
+                "length": 11289586
+            }
+        },
+        "meta": {
+            "numChildren": 0
+        },
+        "data": {
+            "key": "DMSLDPUV",
+            "version": 13017,
+            "itemType": "attachment",
+            "title": "An Introduction to Metallic Glasses and Amorphous Metals (Zbigniew H. Stachurski, Gang Wang) (Z-Library)",
+            "parentItem": "PJ6BW7AK",
+            "linkMode": "imported_file",
+            "contentType": "application/pdf",
+            "charset": "",
+            "filename": "Stachurski 等 - 2021 - An introdiction to metallic glasses and amorphous metals.pdf",
+            "mtime": 1765939885432,
+            "md5": "169f05e616e11e6ec1dfca131fd903d1",
+            "tags": [],
+            "relations": {},
+            "dateAdded": "2026-04-24T06:50:31Z",
+            "dateModified": "2026-04-24T06:56:51Z"
+        }
+    }
+]

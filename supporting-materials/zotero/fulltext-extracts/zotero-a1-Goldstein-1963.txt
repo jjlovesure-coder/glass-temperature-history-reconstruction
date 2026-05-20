@@ -1,0 +1,211 @@
+
+View Online
+
+Export Citation
+RESEARCH ARTICLE | DECEMBER 15 1963
+Some Thermodynamic Aspects of the Glass Transition: Free Volume, Entropy, and Enthalpy Theories
+Martin Goldstein
+J. Chem. Phys. 39, 3369–3374 (1963) https://doi.org/10.1063/1.1734202
+Articles You May Be Interested In
+The enthalpy of sublimation and thermodynamic functions of fermium
+J. Chem. Phys. (December 1989)
+Molar volume, excess enthalpy, and Prigogine-Defay ratio of some silicate glasses with different ( P , T )
+histories
+J. Chem. Phys. (October 2007)
+The glass transition and enthalpy recovery of polystyrene nanorods using Flash differential scanning
+calorimetry
+J. Chem. Phys. (March 2024)
+13 January 2026 14:55:01
+
+
+tHE JOURNAL OF CHEMtCAL PHYS1CS VOLUME 39, NUMBER 12 15 DECEMBER 1963
+Some Thermodynamic Aspects of the Glass Transition: Free Volume, Entropy, and Enthalpy Theories
+MARTIN GOLDSTEIN
+Scientific Laboratory, Ford Motor Company, Dearborn, Michigan (Received 12 July 1963)
+The well-known equation of Davies and Jones for the pressure dependence of the glass transition tem
+perature, dT.ldP= AfJILla= T.VAalLlCp, depends on two independently testable hypotheses: that a one
+parameter description of the excess thermodynamic functions is adequate, and that the glass transition
+occurs when some one thermodynamic function reaches a critical value. It is concluded on the basis of
+experimental data available that dT.ldP <AfJIAa and that dT.ldP= T. VAalACp , which suggests that
+a one-parameter description will not do, and that either the entropy or the enthalpy rather than the free
+volume determines the transition. An examination of specific-heat data leads to the conclusion that the
+only way to reconcile the above results with the WLF equation is to assume that enthalpy per molecular
+unit rather than free-volume fraction is the determining variable.
+I. INFLUENCE OF PRESSURE ON THE TRANSITION
+T
+HERE is at present some controversy as to whether the glass transition is or reflects a thermodynamic transition of the second order,! or whether it can be described in purely kinetic terms. The Ehrenfest equation for a second-order phase change2 is
+(1)
+where dT2/dP is the coefficient expressing the dependence of the transition temperature T2 on pressure, and tJ.{3, tJ.a, tJ.Cp are the discontinuities in compressibility, thermal expansion, and specific heat at the transition. An equation identical in appearance if not in meaning has been derived for the pressure coefficient of the glass transition temperature To, on the assumption that the transition, although kinetic or relaxational in origin, occurs when some internal ordering parameter z, specifying the thermodynamic state, reaches a
+critical value.s It is assumed in the derivation that fast but reversible changes in temperature or pressure can
+be made during which changes in the extensive thermodynamic variables can be experimentally measured. These changes are different from those produced in the slow experiments which define the equilibrium liquid properties, and characterize the glass. In this case, tJ.{3={3liq.-{3gl., etc. Equation (1) is asserted to hold if a single ordering parameter is sufficient to characterize the excess thermodynamic properties of the liquid over those of the glass, but in the event that more than one such parameter is needed, nothing is asserted about dTg/dP, and
+the equation,
+(2)
+is converted - to an inequality, whose sense is determined by coi;.ditions of thermodynamic stability:
+(3)
+Such examinations as have been made of the available data, to be discussed at greater length below, show the inequality (3) to be obeyed, rathe( than Eq. (2). It is the purpose of this paper to stress that Eq. (1) as applied to the glass transition tests not one but two hypotheses, each of which may be tested independently on the basis of available data. To do this we will rederive Eqs. (1) and (2) in a manner that we hope will make their physical meaning more transparent. We consider first the question of the adequacy of a single ordering parameter. For convenience in notation we will refer to excess extensive thermodynamic quantities Ve, Se, He, •• " without implying a separation of the total properties of a substance into Vliq. and Vgl., etc. Only changes in the excess functions have meaning in this sense; they may thus be regarded as specifiable to within arbitrary additive constants for the present.
+dVliq.=dVgl.+dVe= Vagl.dT- V{3gl.dP
++ VtJ.adT- VtJ.{3dP. (4)
+The first two terms on the right-hand side give the changes in a "fast" experiment, and the second two 1 J. H. Gibbs, "Nature of the Glass Transition and the Vitreous give the additional changes in a slow experiment.
+State" in Modern Aspects of the Vitreous State, edited by J. D. We know, of course, that thermodynamic functions
+Mackenzie (Butterworths Scientific Publications, Ltd., London,
+1960). are determined by the two independent variables of 2 H. B. Callen, Thermodynamics (John Wiley & Sons, Inc., temperature and pressure. The question of the adequacy New York, 1960). (London) of a single ordering parameter z is:then the same as
+a R. O. Davies and G. O. Jones, Proc. Roy. Soc. 
+A217, 26 (1953). asking if the excess thermodynamic functions are 3369
+13 January 2026 14:55:01
+
+
+3370 MARTIN GOLDSTEIN
+functions of a single parameter z only
+V.= Ve(z) , S.= S.(z) , H.=H.(z), Z= z(P,T). (5)
+Once the question is formulated in this fashion, it is apparent that z is a redundant variable. As constant z implies constant Ve, Se, He, ••. , we could choose any one of these as a new independent variable, and equate the question of the adequacy of a single ordering parameter with the assertion
+He=H.(V.), S.= Se(V.) , V.= VeeP, T). (6)
+This assertion is the basis of a number of possible relations among experimental quantities, of which only one is derived here. Suppose we change P and T simultaneously in such a way as to maintain V. constant. Then, if Eq. (6) holds, Se must also remain constant.
+dV.= (aV./aT)dT+(aV./ap)dP, (7a)
+= V!ladT- V!l/3dP, (7b)
+i.e., dP= (!la/!l/3)dT at constant V•.
+On substituting this in the equation for entropy change,
+dSe= (aSe/aT)dT+ (aSe/ap)dP, (8a) we find
+dS.= (!lCp/T- V!la2/!l(3)dTj
+and if dVe=O implies dS.=O, we find
+!l/3/!la= TV!la/!lCp.
+(8b)
+(2)
+As Davies and Jones3 point out, this equation was shown by Prigogine and Defay to be solely a consequence of a one-parameter description. Equation (8) gives the change in excess entropy when the temperature is changed at constant excess volume. It is, therefore, a defining equation for a kind of specific heat at constant volume
+( as.) = !lCv,= !lCp_ V!la2
+aT v, T T !l/3'
+which can be rearranged to
+!lCp-!lCv .= TV!la2/!l/3, (9)
+and we recognize an old friend. !lCv, is not the difference between the specific heats at constant total volume for fast and slow experiments, as in a slow experiment at constant total volume Ve changes. This equivalence of Eq. (2) and the vanishing of a specific heat provides an intuitively plausible basis for the sense of the inequality (3); it is an assertion that the specific heat in question shall not be negative. A second question we might ask of a system undergoing a glass transition is: Does the transition occur at a constant value of some one of the excess thermodynamic functions, regardless of the temperature or
+pressure at which it occurs? If we believe in freevolume theories, we assumed it is V. that is constant
+at To\ a recent thermodynamic theory assumes the transition occurs as a result of the vanishing of Se, though the experimental To may be observed at some
+small residual S •.l If it were also true that a oneparameter description sufficed, it is obvious that since constant Ve implies constant Se, we could not experimentally distinguish between these theories: They would all succeed or fail simultaneously. However, since the experimental evidence is against a oneparameter description, it follows that experiments holding selected excess functions constant are distinct, and we can decide between the theories, or if facts dictate, discard them both. Let us assume that some suitable experimental procedure can be found to allow a reasonably reproducible definition of a glass transition temperature To. Imagine a system found to be at To(P) under a
+pressure P. Then if a change in pressure and temperature, holding some excess thermodynamic function
+L. constant, also brings us to the new transition temperature, To (P+dP) , it follows that
+(aT/aph,=dTo/dP.
+On consideration of Eqs. (7a) and (8a) we derive immediately:
+dTg/dP=!l/3/!la if Ve determines To, (7c)
+dTo/dP=TV!la/!lCp if Sedetermines To. (8c)
+Equation (7c) has been derived earlier as a quite straight-forward consequence of free volume considerations.5- 7 For future use we derive the relations for constant He also, a slightly more complicated procedure. We note,
+dH=[V- T(aV/aT)p]dP+CpdT. (lOa)
+The change in H arising from VdP takes place whether the process is fast or slow: We therefore assign this change to the glass and obtain
+dH.=-TV!ladP+!lCpdT, (lOb) leading to
+dTo/dP=TV!la/!lCp if He determines To. (lOc)
+We see that we cannot by this experiment distinguish H. from Se as variables relevant to the glass transition. We trust that the above discussion has made clear the distinction between the two hypotheses contained in the application of Eq. (1) to the glass transition: the first, that the excess thermodynamic functions are functions of a single parameterj the second, that the
+4 M. W. Williams, R. F. Landel, and J. D. Ferry, J. Am. Chern.
+Soc. 77, 3701 (1955).
+6 J. M. O'Reilly, J. Poly. Sci. 57, 429 (1962). fl
+6 J. E. McKinney, H. V. Belcher, and R. S. Marvin, Trans.
+Soc. Rheo!. 4, 347 (1960).
+7 J. D. Ferry and R. A. Stratton, KoII. Z. 171, 107 (1960).
+13 January 2026 14:55:01
+
+
+THERMODYNAMICS OF THE GLASS TRANSITION 3371
+transition occurs when sone one vital excess function takes on a critical value. There are no a priori reasons for ruling out the possibilities that both are false, both true, or one true an:! the other false. We trust also that the distinction is clear between the meaning of Eq. (1) when it appears with the name of Ehrenfest attached, and when it is attributed to Davies and Jones. In the first sense it is descriptive of a situation where two free-energy surfaces of different phases of a substance are in contact along a common line and are tangent to each other along that line. In the second sense we are imagining an area of the equilibrium free-energy surface of the liquid, at any point of which "fast" experiments can be performed, which permit the definition of the thermodynamic properties of a glass associated with the point. If the inequality (3) holds, each point of the P, T plane defines a distinct glass, whose free-energy surface is concave upwards at the point, and everywhere above the equilibrium liquid surface. The excess functions are determined by the second derivatives of the two free-energy surfaces at each point of contact. If these satisfy Eq. (2) rather than the inequality (3), instead of a doubly infinite set of glass surfaces we have a singly infinite set, one surface for each line of constant Le. In other words, a glass derived from the liquid at PI, TI is the same glass as one derived at P 2, T 2, provided both points lie on the same line of constant Le. Now, on the free-energy surface of the equilibrium liquid, we construct lines along which some kinetic parameter-a relaxation time or a viscosity-is constant. If these lines are also lines of constant Le and if Eq. (2) is satisfied at all points, we obtain Eq. (1) in the sense of Davies and Jones. We have, as with the Ehrenfest equation, two free-energy surfaces tangent along a line. However, if the time scale of the experiment is changed, the location of the transition line is changed also. There is not a wide range of reliable data for the testing of Eq. (2), (7c), (Sc), or (lOc) , most of the difficulty lying in adequate determinations of fl{3. Plots of volume compression versus pressure are highly curved everywhere5,8 in contrast to plots of volume or heat content versus temperature, which are usually reasonably straight lines except in the vicinity of Tg. In addition the compressibility at zero pressure in the vicinity of Tg is somewhat more temperature dependent than specific heat and thermal expansion.8,9 Comparison of the data used by Davies and Jones3 in their tabulation of the ratio A = (fl{3/ flex) / (Tg V flex/ flCp ) with more recent measurements on some of the
+same substances6,8,lo suggests that A was greatly overestimated. We have found data on only two
+8 K. H. Hellwege, W. Knappe, and P. Lehmann, Koll. Z. 183, 110 (1962).
+9 T. A. Litovitz, "Liquid Relaxation Phenomena and the Glass
+State" in Non-Crystalline Solids, edited by V. P. Frechette
+(John Wiley & Sons, Inc., New York, 1960).
+10 N. Hirai and H. Eyring, J. Poly. Sci. 37, 51 (1959).
+substances that seem reliable. A rubber-sulfur vulcanizate studied acoustically by McKinney and coworkers6 gave fl{3/ flex in good agreement with the value of Tg V flex/flCp tabulated by O'Reilly/ while O'Reilly's measurements on polyvinyl acetate (confirmed by McKinney and Belcherll) gave fl{3/ flex about twice Tg V flex/flCp •
+In a recent paper, Hirai and EyringlO conclude A""l for rubber, polystyrene, and a polyester, and 2.6 for polyisobutylene. They discuss the experimental data used by them for the first three substances. Their figure for {3liq. of polystyrene, only slightly larger than {3gl" is based on a measurement of the adiabatic bulk modulus acoustically, about 5 deg above Tg. This measurement will clearly give the glassy compressibility rather than that of the liquid. They were aware of, but chose to disregard, more nearly static measurements of Matsuoka and Maxwell which permit an estimate of fl{3 more than tenfold greater.12 More careful work of Hellwege et at.,8 discussed below, suggests a fl{3 of 1.5 X 10-5 atm-I, roo.; a factor of 5 larger than the figure they used for evaluating A. On the other hand, the data they cite for flex is lower by a factor of 2 than that used by Williams, Landel, and Ferry,4 while their flCp is higher by a factor of four than data cited in Wunderlich's tabulation.13 Depending on how these various figures are combined, values of A greater than, equal to, or less than unity may be obtained. The value 16 given in Davies' and Jones' table is almost certainly wrong. The value of fl{3/ flex for the polyester was not based on measured values, but assumed equal to {31iq.!exliq .. The best we can conclude, on the basis of scanty and uncertain data, is that Eq. (2) is not generally true. We will give indirect evidence later for the belief that it is in fact only rarely true. We now consider the experimental coefficient dT g/dP. Direct measurement of the dilatometric glass transition is not easy, but has been done by O'Reilly on polyvinyl acetate5 (which he found in good agreement with the dependence of the dielectric relaxation frequency on pressure some degrees above Tg), Shishkin on polystrene and polymethyl methacrylate,14 Matsuoka and Maxwell on polystyrene,12 and Hellwege and co-workers8 on polystyrene, polymethyl methacrylate, and polyvinyl chloride. O'Reilly finds dTg/dP about O.02°K/atm, and fl{3/ flex about 0.05 oK/atm. Shishkin found dTg/dP for the two polymers he studied equal to O.02°K/atm, but he did not measure fl{3. Matsuoka and Maxwell's figure for dTg/dP in polystyrene (calculated from Fig. 4 of their paper) was 0.036°K/atm, larger than Shishkin's. Their fl{3, 4.3X 10-5 atm-I, combined with flex=4.4X1Q-4,4 gives fl{3/flex equal to O.lOoK/atm.
+11 ]. E. McKinney and H. V. Belcher, J. Res. Natl. Bur. Std.
+(U.S.) 67A, 43 (1963). 12 S. Matsuoka and B. Maxwell, ]. Poly. Sci. 32, 131 (1958).
+13 B. Wunderlich, ]. Phys. Chern. 64, 1052 (1960).
+14 N. Shishkin, Soviet Phys.-Solid State 2, 322 (1960).
+13 January 2026 14:55:01
+
+
+3372 MARTIN GOLDSTEIN
+Hellwege found dTq/dP for polystyrene O.03°K/atm, polymethyl methacrylate 0.023°K/atm, and polyvinyl chloride O.013SoK/atm; the agreement between the first two results and those cited above is fair. In contrast, however, Hellwege's compressibilities, measured with what would seem to be greater accuracy than any others, give !lfJ values that are lower than obtained in earlier work, and very good agreement is found between !lfJ/!la and dTg/dP. On examination of Fig. S of Hellwege's paper, which gives a plot of compressibility fJ as a function of temperature under various applied pressures, we note that in addition to a sharply indicated discontinuity in fJ at what the authors take to be Tg, there is an additional region several degrees below Tg in which the compressibility of the "glassy" state varies rather rapidly with temperature before it settles down to a fairly constant value. It would seem reasonable to assign this additional compressibility to the liquid rather than the glass, the effect being an artifact associated with the time dependence of processes around Tg. If this is done, Hellwege's t.fJ for polystyrene, and presumably for the other polymers studied by him, which were asserted to behave similarly, would be about doubled, and brought into good agreement with the other data cited. Accepting this reinterpretation, we conclude that for these polymeric glasses, dTg/dP is about half of t.fJ/!la: Pressure is only half as effective in shifting the glass transition temperature as free volume considerations would suggest. In contrast McKinney6 found dTg/dP=!lfJ/!la in rubber.
+It was pointed out by O'Reilly,6 by Maurer,15 and
+by Bueche16 that the measurement at low temperature and atmospheric pressure of the densities of glasses prepared by cooling from the melt under high pressures provides a simple test of the validity of the free-volume relation (7c); if that equation is valid, the densities will be the same. The following relation, valid at low enough pressures for !lfJ to be
+constant, is readily derived16:
+l/p(dp/dP) =!lfJ-!la(dTq/dP), (11)
+where l/p(dp/dP) is the coefficient of variation of the density with the pressure P applied during cooling. It has been well known, however, since the classic researches of Tammann,17 that glasses are denser the greater the pressure applied during their formation, implying that !lfJ/!la>dTg/dP. More recent evidence is contained in the papers of O'Reilly,6 Shishkin,14 and
+Maurer.16 Other tests of free volume theories have been made
+by Ferry and Stratton7: They have found a form of the WLF equation (see below), including the effect of pressure on free volume, is fit by some substances and
+1& R. D. Maurer, J. Am. Ceram. Soc. 40, 211 (1957).
+16 F. Bueche, J. Chern. Phys. 36, 2940 (1962).
+17 G. Tammann, Der Glaszustand (L. Voss, Leipzig, 1933).
+not by others; but even where the functional form of the WLF equation was fit, !lfJ was treated by them as an adjustable parameter rather than being experimentally determined. It appears then that free-volume theories of the glass transition are not supported by experimental data of this kind. O'Reilly6 has tabulated, without specific interpretation, the relation between dTg/dP (measured in a variety of ways) and the thermodynamic quantity Tg V!la/!lCP• We reproduce his comparison in Table I. Readers are referred to his paper for the sources of his data. The agreement, in eight or nine out of 10 substances, is remarkable. In our discussion earlier on the relation between !lfJ/!la and TgV!la/!lCp we concluded that such data as was available suggested only that not all substances obeyed Eq. (2). Evidence in support of the stronger statement-that very few do-is provided by the data on dTg/dP cited above. For the substances examined !lfJ/!la is almost always greater than dTg/dP, and TgV!la/!lCp is equal to dTg/dP for a larger but different group of substances. The only exception is rubber, which obeys Eq. (1). The almost general validity of the inequality (3) and Eq. (Sc) cannot as yet be regarded as settled, but the evidence is strong enough to permit us to accept them as working hypotheses. The validity of Eq. (Sc) would seem to be the strongest experimental support yet advanced for the theory of Gibbs,! that the glass transition is thermodynamic, and is associated with either the vanishing of the excess configurational entropy, or'occurs, for kinetic reasons, at some fixed excess entropy.
+II. THERMODYNAMIC VARIABLES AND THE
+WLF EQUATION
+We are faced, however, with the desirability of explaining why, if free volume is not the determining variable, the well-known WLF equation, derivable from free-volume considerations, works as well as it does. The success of the WLF equation, with universal constants independent of the specific substance, has been plausibly explained by its discoverers on the grounds that !la, which is assumed to be the temperature coefficient of the free-volume fraction j, is fortuitously
+about the same for many substances: !la'....4-SXlO-4/oK. More careful comparison with experimental data has shown that ah the "!la" found necessary to fit the WLF equation, differs somewhat from the experimental
+!la, nor is al the same for all substances.18.19 Discrepancies in both cases are within a factor of two. Further, a different functional form for the temper
+18 J. D. Ferry, Viscoelastic Properties of Polymers (John Wiley
+& Sons, Inc., New YO.rk, 1961).
+19 N. Saito, K. Okano, S. Iwayanagi, and T. Hideshima, Solid
+State Phys. 14,344 (1963).
+13 January 2026 14:55:01
+
+
+THERMODYNAMICS OF THE GLASS TRANSITION 3373
+ature dependence of viscosity was derived from a molecular argument by Bueche,16 and shown by him, with the proper choice of two new "universal"constants, to agree with the WLF equation within a percent or so over the claimed range of validity of the latter. One need not, therefore, regard the WLF equation in its present form as sacrosanct, but it is reasonable to hope that any thermodynamic formulation we replace the free-volume theory with shall be consistent with it.
+lt would be possible to preserve the WLF equation, and at the same time include pressure dependence, if some suitably defined entropy coefficient also fortuitously happened to be as universal a constant as is .6.a, for those glass-forming substances to which the WLF equation applies. An extensive examination of specific heat data of some 40 glass-forming substances has been made by
+Wunderlich.13 On perusal of his tabulated data on .6.Cp , it is immediately apparent that neither .6.Cp nor .6.Cp /To is a universal constant, nor, since the
+densities of all these substances differ only slightly, would the entropy density .6.Cp /ToV be. Wunderlich
+has found, however, that if we divide .6.Cp by the molecular weight per "bead"-see his paper for a more detailed description of the definition of a "bead"we find a nearly universal value of 2.7±0.5 caljoK-mole for 39 substances. We note that .6.Cp is the temperature coefficient of He rather than Se. In view of Eq. (Hc) we are led to the conclusion that a modified WLF equation, in which He per mole appears in place of free-volume
+fraction f, will describe both temperature and pressure dependence. We find ourselves back to a modified
+version of the classic view of Arrhenius20 and of Eyring,21 that energy counts after all. The Doolittle equation22 for the dependence of viscosity on free volume, used as a basis for the WLF equation,4 is as follows:
+(12)
+A and B are constants of the substance, B often being of order unity. Williams, Landel, and Ferry assume B=l, and takef=fo+.6.a(T-To), wherefo, an empirical constant, is found to be usually 0.025, and is given the physical interpretation of the free
+volume fraction at To. If .6.a=4.8X1Q-4, the numerical constants in the empirically discovered WLF equation are reproduced. We propose, therefore, that to the extent that
+.6.Cp = 2.7 cal;oK-mole is as universal a value as the
+10 S. Arrhenius, Z. Physik. Chem. 4,226 (1889).
+21 S. Glasstone, K. J. Laidler, and H. Eyring, The Theory of
+Rate Processes (McGraw-Hill Book Company, Inc., New York,
+1941) .
+22 A. K. Doolittle, J. Appl. Phys. 22, 1471 (1951); 23, 236
+(1952).
+TABLE 1. From O'Reilly.6 The units are degrees K/atm. D
+denotes dielectric relaxation; V, volume expansion; U, ultrasonic
+absorption; N, nuclear magnetic resonance; C, dynamic com
+pressibility.
+TVt..a/t..Cp dTg/dP Method
+Polyvinyl acetate 0.025 0.022--D.024 D, V,C
+Polyisobutylene 0.024 0.024 U,N
+Rubber 0.020 0.024 C
+Polyvinyl chloride 0.030- 0.016 D
+Glycerol 0.004 0.004 D
+n-Propanol 0.005 0.007 D
+Selenium 0.011 0.013 V
+Salicin 0.005 0.005 V
+B20 s 0.027 0.020 V
+Colophony 0.011 0.013 V
+• Hellwege's' value for this is 0.0135.
+above .6.a, the Doolittle equation can be written
+'11= A exp(B'/He) ,
+H.= 140+.6.Cp (T- To) - TV.6.aP, (13)
+B'=5.5X103,
+and the WLF equation will be recovered with the same numerical values. The constant 140 in the expression for He has the dimensions of calories per mole, and in the spirit of the WLF approach may be regarded as the excess enthalpy per molecular unit
+needed for the experimental transition to occur. lt is at first blush contrary to intuition that a universal value of He should be found, in view of the large differences in the strength of intermolecular forces in substances fit by this relation, but we must remember that these forces have already been taken into account in determining To, and it is only the further temperature dependence of viscosity once To is observed, that both the free-volume approach and the enthalpy approach suggested here are concerned with. Ferry and Stratton7 pointed out that not all substances showed a pressure dependence of viscosity of the functional form given by Eq. (13) over wide ranges of pressure, and suggest that this is associated with a pressure dependence of the compressibilities. This is equivalent to proposing as a new defining equation for the free-volume fraction f:
+f=fo+ f.T .6.adt-1P!l{3dP, (14)
+T. 0
+where explicit account is now taken of any pressure or temperature dependence of the quantities Aa and .6.{J. Earlier we have shown that in general a doubly infinite set of glass free-energy surfaces exists, each specified by the values PI and TI at which the particular glass
+13 January 2026 14:55:01
+
+
+3374 MARTIN GOLDSTEIN
+would be in equilibrium with the liquid. When we write an equation of the above form, we are requiring
+that a definition of the excess functions L. after finite changes in P and T is possible. For L. to have meaning even to within an additive constant its definition must not depend, except to within an additive constant, on the glass chosen for reference. This in turn implies that the thermodynamic derivatives Cp.gl., O!gl., and {3gl. of the various glasses must be independent of PI and T I , though they may depend on P and T. The extent to which this is true is a question for experiment
+to decide. It is to be hoped that sufficient data will become available on the variation of these quantities, and flCp as well, around To, so that a more exacting test may be made of the validity of the various theories.
+m. DISCUSSION
+We would like to indicate here some reservations we have about the conclusions we have come to. First of all, we have not done full justice to the WLF equation and the free-volume concept, which have been successful in bringing a larger mass of facts together into a single coherent picture than we have indicated.
+It remains to be seen whether an enthalpy formulation can do as well on the same data. On the other hand, the justification of the empirically discovered WLF equation in free-volume terms on the basis of its derivation from the Doolittle free-volume equation need not be regarded as established beyond question. The Doolittle equation as originally proposed applies well above the freezing point,22 and deviations become large in its vicinity. In contrast, the WLF equation is valid only between To and To+ 100, and above this range fails, a result expected by its discoverers, "since for ordinary liquids far above their glass transition temperatures (or freezing points) the temperature dependence of viscosity varies widely and is related to specific details of molecular structure."4 Further, Doolittle's free volume is different in behavior from the WLF free volume, reaching zero only at absolute zero. In addition, the constant B is near unity only for pure hydrocarbon liquids,22 and has been found to be as low as 0.15 in some other nonmetallic liquids,23 a value which would be in serious disagreement with
+the WLF equation. Miller24 has suggested that if it is assumed that the temperature at which the free volume vanishes is a finite one rather than absolute zero, the breakdown of the Doolittle equation near the freezing point can be corrected. This, however, is at the price of treating the free-volume fraction, in part, as an adjmtable temperature-dependent parameter, rather
+23 A. K. Doolittle and D. B. Doolittle, J. App!. Phys. 28, 901
+(1957) .
+24,'\. A. Miller, J. Phys. Chem. 67, 1031 (1963).
+than an independently determined quantity. In fine, it has not been established as yet that any glass-forming liquid obeys the WLF equation near To, and a Doolittle equation at higher temperatures, with uniform values of the parameters, and a consistent definition of the free-volume fraction. Secondly, the procedure of Wunderlich in determining the size of a "bead," while unambiguous, seems
+artificial. It is not surprising that his procedure did not work for B20 3 and H2S04·3H20, and we might
+expect that when a greater variety of substances is
+examined it will fail more often. It remains to be seen whether some independent criterion of selecting an appropriate bead size can be found, or whether the enthalpy theory as formulated here will have to be abandoned in favor of some other. Thirdly, these considerations have not shed any light on the question of kinetic versus thermodynamic
+theories of the transition. It is an unfortunate disadvantage of phase change theories that there is no direct experiment so far thought of, that tests them as a class, i.e., that tells us that kinetic theories will not do, and that we must formulate a phase-change theory. All we can do is examine each such molecular theory on the basis of its own experimental predictions. We have been unfair, in a way, to Gibbs' theory,1 which has made some striking predictions, by demanding that it also describe rheological behavior quantitatively, which it did not set out to do (nor, for that matter, does it require flCp/Tg to be a universal constant). Instead, it makes the qualitative but plausible statement that structural rearrangements will take longer the fewer the configurations available, thus providing a molecular explanation of what would otherwise be a remarkable coincidence: The excess configurational entropy when extrapolated down vanishes some 40 or SO deg below Tg (the Kauzmann
+paradoxl •25), and the WLF equation predicts an infinite viscosity if extrapolated some 40 or SO deg below To. Our formulation retains this prediction of the WLF equation, but shares with it the disadvantage of offering no molecular justification for what looks like the approach to a catastrophe. We conclude, subject to the above reservations, that the most probable conclusion to be drawn from the cited data is that enthalpy is the dominating variable in determining viscous behavior in the vicinity of the glass transition.
+ACKNOWLEDGMENT
+I would like to thank Dr. Serge Gratch for an illuminating discussion.
+2. W. Kauzmann, Chem. Revs. 43,219 (1948).
+13 January 2026 14:55:01

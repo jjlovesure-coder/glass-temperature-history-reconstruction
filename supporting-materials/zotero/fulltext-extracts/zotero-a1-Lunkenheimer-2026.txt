@@ -1,0 +1,281 @@
+1
+The 2/3 Rule of Glass Physics Implies Universalities in Crystal Melting
+Peter Lunkenheimer,1,* Konrad Samwer,2 and Alois Loidl1
+1 Experimental Physics V, Center for Electronic Correlations and Magnetism, University of Augsburg, 86135 Augsburg, Germany 2 1. Physikalisches Institut, University of Göttingen, 37077 Göttingen, Germany
+* Contact author: peter.lunkenheimer@physik.uni-augsburg.de
+Since more than 100 years, melting is thought to be governed by the Lindemann criterion. It assumes that a crystal melts when, upon heating, the growing atomic vibration amplitudes become sufficiently large to destabilize its crystalline lattice. However, it is unclear why the viscosities or the related relaxation times  of the resulting liquids, measured directly at the melting point Tm, differ by up to nine decades, depending on the material. Based on the empirical rule that the ratio of the glasstransition temperature and Tm is about 2/3, here we show that this strong variation is due to differences in the liquid's fragilities, a property associated with pronounced non-Arrhenius behavior and often ascribed to cooperative motions. We propose that, without cooperativity, all crystals would melt into liquids with a universal viscosity value and relaxation time. Hence, the real melting point is only partly determined by the Lindemann criterion and strongly enhanced by the cooperativity of the resulting liquid. Our findings are corroborated by the determination of the idealized, fragility-free melting temperatures, and of the corresponding and values for various example materials.
+I. INTRODUCTION
+The viscosity quantifies the ability of a material to flow in response to an external force. It is approximately proportional to the relaxation time , characterizing particle mobility. Remarkably, the absolute values of these quantities close to the melting point,m := (Tm) and m := (Tm), can vary by up to nine decades for different materials (see Table S1 of the Supplemental Material (SM) [1], including references [2-43]). This strong variation is puzzling. Why has, e.g., benzophenone after melting a viscosity of similar order as water [38,44], while melted SiO2 is much more viscous than honey taken from a fridge [4,45]? Of course, for the covalently bound SiO2, Tm is much higher than for the van-der-Waals system benzophenone, mainly due to the different bonding strengths. However, the huge variance in their m values (Table S1) means that a benzophenone crystal survives heating up to such high temperatures that the particles in the finally formed liquid move extremely fast [37] (m  1×10-10 s; Table S1), while a SiO2 crystal already melts when the particle motion in the resulting liquid is many decades slower. Understanding this "earlier" melting of materials like SiO2 is also of technical relevance as it can be assumed to affect the temperatures necessary for preparing the common silicate glasses used for windows, bottles, etc. The strong variation of m andm is also surprising in light of the finding that in liquids, various crossover effects and transitions between regimes of different transport or relaxation behavior are known to occur at certain universal, materialindependent values of or [46,47,48]. Recently, we reported [42] that thermal-expansion results on crystals are consistent with an enhancement of Tm caused by cooperative particle motions, a property primarily known from the physics of glass-forming liquids [49,50,51,52] but also applicable to ordinary liquids that do not easily form glasses. We rationalized this finding by a reduction of entropy, leading to an increase of the free energy in the liquid state [42]. Could different degrees of cooperativity be responsible for the strong material-dependent variation of m and m? In other words, would this variation vanish and a universal ηimd and τimd be observed if cooperativity could be "switched off"? Then the materials
+would melt at an "idealized" melting temperature Timd, only determined by the Lindemann criterion and not affected by cooperativity. In systems like benzophenone (so-called "fragile" materials [4,53]), high cooperativity can be assumed to shift the actual Tm to temperatures far above Timd. Therefore, m andm of such materials are significantly reduced, bearing in mind that and strongly decrease with increasing temperature. Without this effect, m and m would be much higher, possibly approaching the same values as in systems where cooperativity is not important (termed "strong") and, thus, Timd ≈ Tm. To confirm this scenario, in the present work we derive ηimd and τimd based on
+the 2/3 rule and on the relation of Tm and Timd, recently proposed in Ref. [42]. We check the validity of this approach for various example materials.
+
+
+2
+Cooperativity causing fragile behavior is an essential ingredient in various theories of the glass transition, the crossover of a supercooled liquid into a non-crystalline solid [49,50,52]. We use this term as defined in the pioneering work by Adam and Gibbs [54] and also considered in various later works (e.g., 49,50,51,52,55]). There a glass-forming material is assumed to consist of "cooperatively rearranging regions" (CRRs), in which the molecules move in a correlated way. The temperature dependence of cooperativity is believed to lead to fragility, i.e., deviations of the viscosity of liquids from Arrhenius behavior,  exp[E/(kBT)] (where E is an energy barrier), expected for simple thermal activation of the associated particle motions. Such deviations can occur for all types of liquids but are best observed in liquids that can be easily supercooled, because there a broad temperature range, extending significantly below Tm is available. At very high temperatures, essentially single-particle motions dominate because there the interactions leading to cooperative behavior can be neglected, compared to the high thermal energy. However, with decreasing temperature increasingly larger effective energy barriers emerge due to continuously rising cooperativity, i.e., a growth of the CRRs mentioned above, thus explaining the often observed deviations from Arrhenius behavior [49,51,56]. The theoretical foundations of this scenario are treated in detail in the mentioned work by Adam and Gibbs [54] and, in more advanced form, within the framework of the random first-order transition theory, merging the Adam-Gibbs theory with other, more recent ones such as the modecoupling theory [55,57]. Notably, there are also various alternative theoretical approaches that are able to explain the typical nonArrhenius behavior of most glass-forming liquids, without invoking prominent contributions from cooperativity effects (e.g., refs. [13,58,59,60]). Each of these competing models assumes a specific physical mechanism that gives rise to fragile behavior. The present work does not intend to clarify the validity of these various approaches but to discuss the importance of the fragility for the observed strong variation of m and m..
+II. FRAGILITY AND ITS INFLUENCE ON VISCOSITY AT TM
+The degree of non-Arrhenius behavior can be quantified by the fragility index m [2]. Within an Angell plot [61], or  versus the Tg-scaled inverse temperature (Fig. 1), m is the slope close to Tg (cf. dotted line for m = 50). The solid lines in Fig. 1 are calculated by the Vogel-Fulcher-Tammann (VFT) formula, written in its modified form as proposed by Angell [4]
+y = y0 exp ( DTVF
+T − TVF
+) (1)
+where y stands for  or . TVF is the Vogel-Fulcher temperature, and D denotes the strength parameter, characterizing the deviations from Arrhenius behavior. Equation (1) is often used for the empirical description of (T) or (T) curves in supercooled liquids [4,49,51] and was theoretically rationalized in several theoretical approaches [54,62]. Its divergence at TVF may support theories assuming a hidden phase transition underlying the glass transition [51,52,54,57]. While Eq. (1) is the most employed function for fitting such non-Arrhenius behavior, also numerous other empirical or theoretically founded functions exist to describe (T) or (T) data [13,58,59,60,63]. We want to point out that the principal conclusions of our work do not rely on the occurrence of such a divergence, and here the VFT formula can be regarded as a formal parameterization of the experimental data only. The lines in Fig. 1 are shown for both and (right and left ordinate, respectively) and for different fragility indices. The strong deviations from Arrhenius behavior (straight line in this representation) for high m values become obvious. Making the common assumption of (Tg) = 1012 Pa s or (Tg) = 100 s and using 10-14 s or 10-4 Pa s as typical pre-exponential factors [2,4], leads to m = mmin = 16 for bare Arrhenius behavior. (For the viscosity, instead often 0  10-5 Pa s is assumed [4,49,53], which results in mmin  17 for pure Arrhenius behavior. This minor 6% difference, reflecting a weak temperature dependence in the /ratio [2], does not affect the conclusions of the present work.) It should be noted that Fig. 1 assumes  . While this proportionality often is not exactly fulfilled [64], the deviations are rather small when compared to the huge temperature-dependent variations of and , extending over many decades. An example for the very similar temperature dependences of both quantities for two molecular glass formers is provided in Ref. [24].
+
+
+3
+FIG. 1. Schematic Angell plot of (left ordinate) and (right ordinate) and their fragility dependence at Tm. The lines were calculated by Eq. (1) for different fragility values, indicated in the figure. For m = 50, the dotted line shows the slope at Tg defining m [2]. The dashed and dash-dotted lines indicate Tg and Tm, respectively, obeying the 2/3 rule. The shaded areas visualize (from left to right) the temperature regions of the liquid, supercooled liquid, and glass states. The spheres represent the expected m and m values. The inset shows the m dependence of m and m (left and right ordinate, respectively). The squares and triangles are experimental values (Table S1), the line was calculated using Eq. (3), and the spheres correspond to those in the main frame.
+Figure 1 reveals a straightforward corroboration for the above-suggested influence of fragility on m or m: According to the empirical "2/3 rule",
+Tg  2/3 Tm , (2)
+known in glass physics [11,22,42,49,65] [see Fig. 2(a) for a demonstration of its approximate validity], the melting point in Fig. 1 can be estimated by the vertical dash-dotted line [66]. As indicated by the spheres, then the absolute values of m or m should strongly depend on fragility. This remains valid, even when considering that Eq. (2) is often regarded as an approximate "rule of thumb" only and that the proportionality factor varies by about 0.15, i.e., ~23 % [Fig. 2(b)]. To proceed further, we make use of the relation D = m2min ln10 (m − mmin)
+⁄ from Ref. [2], relating the strength parameter of the VFT equation to the fragility index. It exactly follows from the VFT equation. Accounting for this relation and using Eqs. (1) and (2), m(m) and m(m) can be calculated (see SM [1]), leading to:
+log10 ym = m2min
+mmin + m⁄2 + log10 y0 (3)
+Here ym stands for m or m and log10 y0 is about -4 or -14 for or , respectively [67]. This formula should be only approximately valid because the ratio Tg/Tm varies by about 23 % [Fig. 2(b)], the preexponential factors can differ by 1-2 decades, and Eq. (1) does not always lead to perfect fits of the experimental data [23,68]. Nevertheless, as shown in the inset of Fig. 1, indeed the general trend of the experimental m(m) and m(m) data (symbols; Table S1) is reasonably matched by Eq. (3) (line). For systems with nearly pure Arrhenius behavior (m = mmin  16), Eq. (3) predicts log10m  -3.33 or log10m  6.67. Notably, the latter value is in accord with the experimental findings for the covalent-network glass formers SiO2 and albite, which have very low fragilities of m = 20 and 22 and reveal experimental values of log10m  6.7 and 7.0, respectively (Table S1).
+
+
+4
+FIG. 2. Verification of the 2/3 rule. (a) Tg versus Tm plotted in a double-logarithmic representation for more than 80 materials from different material classes as listed in the legend [42] (see Supplemental Material of Ref. [42] for a list of all values and sources). The dashed line shows a fit with Tg = a Tm (i.e., a straight line with slope one in this log-log plot), resulting in a = 0.65, close to the often-reported value Tg/Tm  2/3. (b) Plot of Tg/Tm versus Tm (using a logarithmic scale for the latter), demonstrating the scatter of a. The dash-dotted line indicates the value 2/3.
+III. DERIVING UNIVERSALITIES FOR IDEALIZED MELTING
+In Ref. [42], we found that the thermal expansion of crystals is not inversely proportional to Tm but scales with m, analogous to earlier results for glasses and Tg [69]. This implies that the Lindemann criterion, a well-established concept [70] assuming that crystals melt when the amplitudes of their atoms' thermal vibrations exceed a certain percentage of the lattice-site spacing [71,72], is insufficient to describe melting. Instead, melting is also strongly affected by the material's fragility. As shown in Ref. [42], the thermal-expansion data are consistent with an enhancement of Tm by a factor m/mmin, i.e.:
+Tm = (m mmin
+⁄ ) Timd. (4)
+The solid line in Fig. 3(a) shows an Arrhenius plot of (T) calculated from Eq. (1) using, as an example, approximate parameters as reported for glycerol [23] having intermediate fragility, m  53. As discussed above, at high temperatures thermally activated single-particle motions should dominate, because there the cooperativity can be neglected, compared to the high thermal energy. Hence there, y(T) should follow an Arrhenius law,
+y = y0 exp (DTVF
+T ), (5)
+derived from Eq. (1) for T → . This leads to the hypothetical cooperativity-free (T) shown by the dashed straight line in Fig. 3(a). For alternative scenarios not considering cooperativity for the explanation of non-Arrhenius behavior, it also seems reasonable to assume Arrhenius temperature dependence at high temperatures. The particle motions determining viscosity are essentially thermally activated and, only upon cooling towards the glass temperature, deviations (no matter whether caused by cooperativity or not) develop. Indeed, high-temperature Arrhenius behavior was experimentally found for various materials [73,74,75] and used as a measure of fragility in Ref. [76]. As indicated in Fig. 3(a), after determining Tg from (Tg) = 100 s, one can apply Eq. (2) to deduce Tm and then derive Timd from Eq. (4). The star in Fig. 3(a) shows the resulting log10 τimd = −3.33, the same value as deduced from
+Fig. 1 for m of strong materials with m = mmin. For the viscosity, similar considerations lead to log10 ηimd = 6.67, in accord with log10m  6.7 experimentally found for SiO2 whose m  20 is close to mmin (Table S1) [4]. Consequently,
+
+
+5
+we propose the existence of a universal, fragility-independent value of τimd (and, correspondingly, ηimd), a fundamental finding of the present work. Figure 3(b) shows the same construction for three different m values within an Angell plot. Obviously, high fragilities imply large differences between Tm (spheres) and Timd (stars). Both temperatures approach each other for small fragilities, becoming identical for m = mmin. Identical values of log10 τimd (left ordinate) or log10 ηimd (right ordinate) result for all fragilities (dash-dotted line). The energy barriers E (in K) of the dashed Arrhenius lines in Fig. 3 are equal to DTVF [Eq. (5)]. Notably, E is proportional to Timd. This becomes obvious if one sets T = Timd in Eq. (5), which leads to (log10 yimd − log10 y0) ln10 = E Timd
+⁄ , resulting in:
+E = 24.6 Timd (6)
+E represents the energy barrier (in K) for fragility-free single-particle motion in the liquid. In accord with Eq. (6), it seems reasonable that E is much higher than the thermal energy kBTimd needed to achieve 10-20% vibration amplitude in relation to the lattice-site spacing in the crystal, according to the Lindemann criterion [71,72].
+FIG. 3. (a) Arrhenius plot of (T). As an example, the solid line is calculated by Eq. (1) using D = 15.8 (implying m = 53.3) and TVF = 132 K as reported for glycerol [23]. For 0 the idealized value of 10-14 s is assumed. Dashed line: Arrhenius law, reflecting the hypothetical behavior without the effects leading to fragility [Eq. (5)]. The dotted lines show (from left to right) the characteristic temperatures Tm, Tg, and Timd. The dash-dotted line indicates τimd = 10−3.33s, deduced assuming Tg/Tm = 2/3 and Tm= m 16
+⁄ Timd. The sphere and star denote m and τimd, respectively. (b) Angell plot of (T) (left ordinate) or (T) (right ordinate), calculated using Eq. (1) for three fragilities. The meaning of the lines and symbols are the same as in frame (a).
+The above, essentially graphically based considerations can be confirmed by some straightforward calculations. We do this for free values of the preexponential factor y0 and of y(Tg) and define: l0:= log10 y0 and lg:= log10[y(Tg)] (cf. Fig. S1). Using rather simple algebra (see SM [1]), one then can derive:
+log10 yimd = Tg
+Tm
+(lg − l0) + l0 (7)
+Equation (7) implies that a fixed Tg/Tm ratio leads to universal m and m values at the idealized melting temperature. Even when taking into account the mentioned scatter of Tg/Tm of about 0.15 and the larger, materialdependent variation of lo by 1-2 decades [partly caused by uncertainties from the extrapolation T→, see Fig. 3(a)], Eq. (7) leads to a much smaller variance of yimd than the observed, huge nine-decades variation of ym (inset of Fig. 1).
+
+
+6
+Thus, the latter is mostly due to cooperativity (or any alternative mechanism giving rise to fragility). Using actual values for the parameters in Eq. (7), i.e., Tg/Tm = 2/3, lg = 2 or 12, and l0 = -14 or -4 (for and , respectively), leads to log10 τimd = −3.33 and log10 ηimd = 6.67, in agreement with the results derived above from Fig. 3.
+IV. EXPERIMENTAL EXAMPLES
+Figure 4 shows two experimental examples using (T) data for the molecular glass former glycerol [23] [Fig. 4(a)] and the polymer poly(ethylene oxide) [PEO; Fig. 4(b)] [39,41] (open symbols). The solid lines are fits with the VFT formula, Eq. (1), and the dashed lines show (T) without cooperativity. The evaluation is analogous to Fig. 3(a), however, using experimental values for Tm and m [22,23,39,40] to calculate Timd via Eq. (4). Glycerol is an intermediate and PEO a fragile liquid and their m values [23,41] (spheres in Fig. 4) differ by about two decades. In contrast, their log10 τimd values of -3.4 and -4.0, deduced from Fig. 4, vary much less and are compatible with -3.33 derived above. The deviations from this calculated value are due to the differences of the parameters Tg/Tm = 2/3, lg = 2, l0 = -14, assumed in its derivation, from the experimental ones. This is especially relevant for l0 which is -14.4 for glycerol and -13.4 for PEO. For both materials, Tm and Timd differ considerably, but this difference is more pronounced for the fragile PEO, revealing the strong influence of cooperativity on the melting temperature. In the SM (Fig. S3) [1], analogous results are documented for another molecular and polymeric glass former. Moreover, in Fig. S4 [1] experimental examples are provided for viscosity data of three network glass formers and a metallic system. Again, strongly varying values of m for the different materials (by 6.6 decades) are modified into much less varying values of ηimd if one corrects for the influence of fragility. As discussed above, the remaining variation of about 2.8 decades is due to the fact that the VFT does not always lead to perfect fits, the 2/3 factor reveals some scatter [Fig. 2(b)], and the values of lg and l0 differ somewhat for different materials.
+FIG. 4. Symbols: Arrhenius plots of the temperature-dependent of glycerol [23] (a) and PEO [39,41] (b). Solid lines: fits with Eq. (1). m was derived from D [2]. The two leftmost dotted lines indicate experimental values of Tm and Tg [22,23,40] and the lower double arrows visualize Tg/Tm. The dashed lines show (T) without fragility [Eq. (5)]. The rightmost dotted lines indicate Timd, determined from the experimental Tm using Eq. (4) (the factor m/16 is indicated by the upper double arrows). The dash
+dotted lines and stars represent the resulting τimd. The spheres show m.
+
+
+7
+V. SUMMARY AND CONCLUSIONS
+In conclusion, the experimentally founded existence of an approximately fixed Tg/Tm ratio (Fig. 2) [11,22,42,49,65] implies a fundamental relaxation time and viscosity for fragility-free melting. Notably, this statement is completely independent of the somewhat arbitrary definition of Tg, which essentially depends on the average lifetime (or patience) of the observing species [77]. Using the usual definitions (Tg) = 100 s and (Tg) = 1012 Pa s and making typical assumptions for the involved parameters, we obtain the universal values τimd =
+10−3.33s and ηimd = 106.67Pa s. This "idealized" melting is only governed by the Lindemann criterion and, for fragile liquids, would lead to much smaller melting temperatures than real-world melting. However, the latter is also strongly affected by the mechanism causing fragility in the liquid phase, e.g., the cooperativity of particle motion, which considerably enhances Tm. The experimentally observed strong variation of and at Tm and the difference of real-world and Lindemann melting can be completely ascribed to this fragility effect and, on a microscopic level, thus are explained by the material-dependent degree of cooperativity of molecular motions. Notably, it is fortunate that the melts of the widely applied silicate glasses are rather strong liquids, as otherwise the temperatures needed for their production from the crystalline raw materials would be much higher. In this respect, strong materials should generally be preferable for applications. As there is no reason to assume that the concepts of cooperativity and fragility only apply to liquids that can be easily supercooled [42], we want to point out that the considerations of the present work are valid for all liquids, irrespective of their glass-forming abilities.
+In any case, for a deeper understanding of the present findings, a theoretical explanation for one of the closely interrelated values τimd ≈ 10−3.33 s, ηimd ≈ 106.67 Pa s, Tg/Tm ≈ 2/3 or E Timd
+⁄ ≈ 24.6 is desirable. The latter one seems the most fundamental as it connects two, at first glance unrelated energy scales: the average barrier E, relevant for fragility-free, relaxational particle motions within the liquid, and the energy kBTimd which (within the Lindemann picture) is characteristic for vibrational motions that are sufficiently vigorous to trigger idealized melting without fragility.
+ACKNOWLEDGMENTS
+We thank Alessio Zaccone for stimulating discussions.
+[1] See Supplemental Material at [URL will be inserted by publisher] for a list of the material parameters shown in the inset of Fig. 1 (Table S1), detailed derivations of Eqs. (3) and (7) (including Fig. S1), and for additional experimental examples, analogous to Fig. 4 (Figs. S2 and S3). [2] R. Böhmer, K. L. Ngai, C. A. Angell, and D. J. Plazek, Nonexponential relaxations in strong and fragile glass formers, J. Chem. Phys. 99, 4201–4209 (1993). [3] L. G. Van Uitert, Relations between melting point, glass transition temperature, and thermal expansion for inorganic crystals and glasses, J. Appl. Phys. 50, 8052–8061 (1979). [4] C. A. Angell, Strong and fragile liquids, in Relaxations in complex systems, edited by K. L. Ngai and G. B. Wright (NRL,Washington, DC, 1985), pp. 3–11. [5] S. Webb and R. Knoche, The glass-transition, structural relaxation and shear viscosity silicate melts, Chemical Geology 128, 165–183 (1996). [6] L. M. Anovitz and J. G. Blencoe, Dry melting of high albite, Am. Mineral. 84, 1830–1842 (1999). [7] A. Sipp, Y. Bottinga, and P. Richet, New high viscosity data for 3D network liquids and new correlations between old parameters, J. Non Cryst. Solids 288, 166–174 (2001). [8] D. Huang and G. B. McKenna, New insights into the fragility dilemma in liquids, J. Chem. Phys. 114, 5621–5630 (2001). [9] C. T. Moynihan and S. Cantor, Viscosity and its temperature dependence in molten BeF2, J. Chem. Phys. 48, 115–119 (1968). [10] A. Napolitano, P. B. Macedo, and E. G. Hawkins, Viscosity and density of boron trioxide, J. Am. Ceram. Soc. 48, 613–616 (1965). [11] S. Sakka and J. D. MacKenzie, Relation between apparent glass transition temperature and liquids temperature for inorganic glasses, J. Non-Cryst. Solids 6, 145–162 (1971). [12] D. W. Henderson and D. G. Ast, Viscosity and crystallization kinetics of As2Se3, J. Non-Cryst. Solids 64, 43–70 (1984). [13] J. Krausser, K. H. Samwer, and A. Zaccone, Interatomic repulsion softness directly controls the fragility of supercooled metallic melts, Proc. Natl. Acad. Sci. U.S.A. 112, 13762–13767 (2015). [14] I. Gallino, J. Schroers, and R. Busch, Kinetic and thermodynamic studies of the fragility of bulk metallic glass forming liquids, J. Appl. Phys. 108, 063501 (2010). [15] A. Masuhr, T. A. Waniuk, R. Busch, and W. L. Johnson, Time scales for viscous flow, atomic transport, and crystallization in the liquid and supercooled liquid states of Zr41.2Ti13.8Cu12.5Ni10.0Be22.5, Phys. Rev. Lett. 82, 2290–2293 (1999). [16] T. Waniuk, J. Schroers, and W. L. Johnson, Timescales of crystallization and viscous flow of the bulk glass-forming Zr-TiNi-Cu-Be alloys, Phys. Rev. B 67, 184203 (2003).
+
+
+8
+[17] P. Boivin, J. C. Berthelay, Y. Blanc, A. Coulet, and R. Castanet, Determination of temperature and enthalpy of melting of alkali disilicates by differential calorimetric analysis, J. Mater. Sci. 28, 1834–1838 (1993). [18] G. S. Meiling, Crystallization and melting kinetics of sodium disilicate (PhD thesis, Massachusetts Institute of Technology, Cambridge, MA, 1966) (https://dspace.mit.edu/handle/1721.1/89247). [19] I. Gallino, On the fragility of bulk metallic glass forming liquids, Entropy 19, 483 (2017). [20] B. Damaschke and K. Samwer, Thermal expansion measurements of glass-forming alloys in the melt and the undercooled state under microgravity conditions, Appl. Phys. Lett. 75, 2220–2222 (1999). [21] S. C. Glade and W. L. Johnson, Viscous flow of the Zr11Cu47Ti34Ni8 glass forming alloy, J. Appl. Phys. 87, 7249–7251 (2000). [22] R. G. Beaman, Relation between (apparent) 2nd-order transition temperature and melting point, J. Polym. Sci. 9, 470–472 (1952). [23] P. Lunkenheimer, S. Kastner, M. Köhler, and A. Loidl, Temperature development of glassy -relaxation dynamics determined by broadband dielectric spectroscopy, Phys. Rev. E 81, 051504 (2010). [24] P. Lunkenheimer and A. Loidl, Glassy Dynamics: From millihertz to terahertz, in The Scaling of relaxation, edited by F. Kremer and A. Loidl (Springer, Cham, 2018), pp. 23–59. [25] P. Richet and Y. Bottinga, Anorthite, andesine, wollastonite, diopside, cordierite and pyrope: thermodynamics of melting, glass transitions, and properties of the amorphous phases, Earth and Planetary Science Letters 67, 415–432 (1984). [26] A. E. M. Anthony, P. F. Barrett, and B. K. Dunning, Verification of a mechanism for nucleating crystallization of supercooled liquids. Mater, Chem. Phys. 25, 199–205 (1990). [27] E. Rössler, K.-U. Hess, and V. N. Novikov, Universal representation of viscosity in glass forming liquids, J. Non-Cryst. Solids 223, 207–222 (1998). [28] C. M. Roland, P. G. Santangelo, and K. L. Ngai, The application of the energy landscape model to polymers, J. Chem. Phys. 111, 5593–5598 (1999). [29] A. Arbe, D. Richter, J. Colmenero, and B. Farago, Merging of the and relaxations in polybutadiene: A neutron spin echo and dielectric study, Phys. Rev. E 54, 3853–3869 (1996). [30] M. Naoki, K. Ujita, and S. Kashima, Pressure-volume-temperature relations and configurational energy of liquid, crystal, and glasses of D-sorbitol, J. Phys. Chem. 97, 12356–12362 (1993). [31] A. Nakhel, A. Eljazouli, M. Elmorabit, E. Ballouki, J. Fornazero, and J. Huck, La viscosité du maltitol, J. Phys. Condens. Matter 11, 7977–7994 (1999). [32] P. Sippel, P. Lunkenheimer, S. Krohns, E. Thoms, and A. Loidl, Importance of liquid fragility for energy applications of ionic liquids, Sci. Rep. 5, 13922 (2015). [33] K. Nishikawa, S. Wang, H. Katayanagi, S. Hayashi, H. Hamaguchi, Y. Koga, and K. Tozaki, Melting and freezing behaviors of prototype ionic liquids, 1-butyl-3-methylimidazolium bromide and its chloride, studied by using a nano-watt differential scanning calorimeter, J. Phys. Chem. B 111, 4894–4900 (2007). [34] K. R. Seddon, A. Stark, and M. J. Torres, Viscosity and density of 1-alkyl-3-methylimidazolium ionic liquids, ACS Symp. Ser. 819, 34–49 (2002). [35] A. Ø. Madsen, R. Mattson, and S. Larsen, Understanding thermodynamic properties at the molecular level: Multiple temperature charge density study of ribitol and xylitol, J. Phys. Chem. A 115, 7794–7804 (2011). [36] V. N. Novikov and A. P. Sokolov, Role of quantum effects in the glass transition, Phys. Rev. Lett. 110, 065701 (2013). [37] P. Lunkenheimer, L. C. Pardo, M. Köhler, and A. Loidl, Broadband dielectric spectroscopy on benzophenone:  relaxation,  relaxation, and mode coupling theory, Phys. Rev. E 77, 031506 (2008). [38] M. Kerscher, J. H. Jander, J. Cui, M. M. Martin, M. Wolf, P. Preuster, M. H. Rausch, P. Wasserscheid, T. M. Koller, and A. P. Fröba, Viscosity, surface tension, and density of binary mixtures of the liquid organic hydrogen carrier diphenylmethane with benzophenone, Int. J. Hydrogen Energy 47, 15789–15806 (2022). [39] P. Lunkenheimer and A. Loidl, Relaxation dynamics of poly(ethylene oxide), Macromolecules 58, 3547–3553 (2025). [40] M. Schmidt and F. H. J. Maurer, Pressure-volume-temperature properties and free volume parameters of PEO/PMMA blends, J. Polym. Sci. B Polym. Phys. 36, 1061–1080 (1998). [41] C. Porter and R. A. Boyd, A dielectric study of the effects of melting on molecular relaxation in poly(ethylene oxide) and polyoxymethylene, Macromolecules 4, 589–594 (1971). [42] P. Lunkenheimer, K. Samwer, and A. Loidl, Crystal melting influenced by particle cooperativity of the liquid, Phys. Rev. B 110, 134110 (2024). [43] R. A. Lange, A revised model for the density and thermal expansivity of K2O-Na2O-CaO-MgO-Al2O3-SiO2 liquids from 700 to 1900 K: extension to crustal magmatic temperatures, Contrib. Mineral Petrol 130, 1–11 (1997). [44] A. Dehaoui, B. Issenmann, and F. Caupin, Viscosity of deeply supercooled water and its coupling to molecular diffusion, Proc. Natl. Acad. Sci. 112, 12020–12025 (2015). [45] D. Gómez-Díaz, J. M. Navaza, and L. C. Quintáns-Riveiro, Effect of temperature on the viscosity of honey, Int. J. Food Prop. 12, 396–404 (2009). [46] V. N. Novikov and A. P. Sokolov, Universality of the dynamic crossover in glass-forming liquids: A “magic” relaxation time, Phys. Rev. E 67, 031507 (2003). [47] T. Blochowicz, C. Gainaru, P. Medick, C. Tschirwitz, and E. A. Rössler, The dynamic susceptibility in glass forming molecular liquids: The search for universal relaxation patterns II, J. Chem. Phys. 124, 134503 (2006). [48] F. Mallamace, Transport properties of glass-forming liquids suggest that dynamic crossover temperature is as important as the glass transition temperature, Proc. Natl. Acad. Sci. 107, 22457–22462 (2010). [49] P. G. Debenedetti and F. H. Stillinger, Supercooled liquids and the glass transition, Nature 410, 259–267 (2001). [50] M. D. Ediger, C. A. Angell, and S. R. Nagel, Supercooled liquids and glasses, J. Phys. Chem. 100, 13200–13212 (1996). [51] S. A. Kivelson and G. Tarjus, In search of a theory of supercooled liquids, Nature Mater. 7, 831–833 (2008).
+
+
+9
+[52] L. Berthier and G. Biroli, Theoretical perspective on the glass transition and amorphous materials, Rev. Mod. Phys. 83, 587–645 (2011). [53] C. A. Angell, Formation of glasses from liquids and biopolymers, Science 267, 1924–1935 (1995).
+[54] G. Adam and J. H. Gibbs, On the temperature dependence of cooperative relaxation properties in glass‐forming liquids, J. Chem. Phys. 43, 139–146 (1965). [55] T. R. Kirkpatrick, D. Thirumalai, and P. G. Wolynes, Scaling concepts for the dynamics of viscous liquids near an ideal glassy state, Phys. Rev. A 40, 1045–1054 (1989). [56] Th. Bauer, P. Lunkenheimer, and A. Loidl, Cooperativity and the freezing of molecular motion at the glass transition, Phys. Rev. Lett. 111, 225702 (2013). [57] T. R. Kirkpatrick and P. G. Wolynes, Stable and metastable states in mean-field Potts and structural glasses, Phys. Rev. B 36, 8552–8564 (1987). [58] M. H. Cohen and G. S. Grest, Liquid-glass transition, a free-volume approach, Phys. Rev. B 20, 1077–1098 (1979). [59] D. Kivelson, S. A. Kivelson, X. Zhao, Z. Nussinov, and G. Tarjus, A thermodynamic theory of supercooled liquids, Physica A 219, 27–38 (1995). [60] J. C. Mauro, Y. Yue, A. J. Ellison, P. K. Gupta, and D. C. Allan, Viscosity of glass-forming liquids, Proc. Natl. Acad. Sci. U.S.A. 106, 19780–19784 (2009). [61] C. A. Angell and W. Sichina, Thermodynamics of the glass transition: Empirical aspects, Ann. N. Y. Acd. Sci. 279, 53–67 (1976). [62] M. H. Cohen and D. Turnbull, Molecular Transport in Liquids and Glasses, J. Chem. Phys. 31, 1164–1169 (1959). [63] C. A. Angell, P. H. Poole, and J. Shao, Glass-forming liquids, anomalous liquids, and polyamorphism in liquids and biopolymers, Nuovo Cimento D 16, 993–1052 (1994). [64] Z. Shi, P. G. Debenedetti, and F. H. Stillinger, Relaxation processes in liquids: Variations on a theme by Stokes and Einstein, J. Chem. Phys. 138, 12A526 (2013). [65] W. Kauzmann, The nature of the glassy state and the behavior of liquids at low temperatures, Chem. Rev. 43, 219–256 (1948). [66] C. A. Angell, Glass-formers and viscous liquid slowdown since David Turnbull: enduring puzzles and new twists, MRS. Bull. 33, 544–555 (2008). [67] Here and in the following, when providing absolute values for the logarithms of the viscosity or relaxation time, we assume the units Pa s and seconds, respectively. [68] P. Lunkenheimer, F. Humann, A. Loidl, and K. Samwer, Universal correlations between the fragility and the interparticle repulsion of glass-forming liquids, J. Chem. Phys. 153, 124507 (2020). [69] P. Lunkenheimer, A. Loidl, B. Riechers, A. Zaccone, and K. Samwer, Thermal expansion and the glass transition, Nat. Phys. 19, 694–699 (2023). [70] G. de With, Melting is well-known, but is it also well-understood? Chem. Rev. 123, 13713–13795 (2023). [71] F. A. Lindemann, The calculation of molecular vibration frequencies, Phys. Z. 11, 609–612 (1910). [72] J. J. Gilvarry, The Lindemann and Grüneisen laws, Phys. Rev. 102, 308–316 (1956). [73] F. Stickel, E. W. Fischer, and R. Richert, Dynamics of glass-forming liquids. II. Detailed comparison of dielectric relaxation, dc-conductivity, and viscosity data, J. Chem. Phys. 104, 2043–2055 (1996). [74] C. Hansen, F. Stickel, T. Berger, R. Richert, and E. W. Fischer, Dynamics of glass-forming liquids. III. Comparing the dielectric α- and β-relaxation of 1-propanol and o-terphenyl, J. Chem. Phys. 107, 1086–1093 (1997). [75] C. Hansen, F. Stickel, R. Richert, and E. W. Fischer, Dynamics of glass-forming liquids. IV. True activated behavior above 2 GHz in the dielectric -relaxation of organic liquids, J. Chem. Phys. 108, 6408–6415 (1998). [76] V. N. Novikov and A. P. Sokolov, Poisson’s ratio and the fragility of glass-forming liquids, Nature 431, 961–963 (2004). [77] P. Lunkenheimer, U. Schneider, R. Brand, and A. Loidl, Glassy dynamics, Contemp. Phys. 41, 15–36 (2000).
+
+
+1
+Supplementary Material
+for
+The 2/3 Rule of Glass Physics Implies Universalities in Crystal Melting
+Peter Lunkenheimer1,*, Konrad Samwer2, and Alois Loidl1
+1 Experimental Physics V, Center for Electronic Correlations and Magnetism, University of Augsburg, 86135 Augsburg, Germany 2 1. Physikalisches Institut, University of Göttingen, 37077 Göttingen, Germany
+* Contact author: peter.lunkenheimer@physik.uni-augsburg.de
+TABLE S1. Material parameters. Fragility indices m, melting temperatures Tm, relaxation times m at Tm, and viscosities m at Tm of various glass formers as used in the inset of Fig. 1.
+m Tm (K) m (s) m (Pas)
+SiO2 20 [1] 2003 [2] 5.0106 [3] Albite 22 [4] 1373 [5] 1.1107 [6] BeF2 24 [7] 821 [2] 5.6105 [8] ZnCl2 30 [1] 590 [2] 5.0 [3] B2O3 32 [1] 793 [2] 2340 [9] As2Se3 36 [7] 645 [10] 9 [11] Zr41.2Ti13.8Cu12.5Ni10Be22.5 39 [12] 937 [13] 34 [14] Zr46.75Ti8.25Cu7.5Ni10Be27.5 43 [13] 1050 [13] 17 [15] Na2Si2O5 45 [1] 1147 [16] 900 [17] Zr11Cu47Ti34Ni8 47 [18] 1160 [19] 0.4 [20] Glycerol 53 [1] 291 [21] 1.710-9 [22] 1.7 [23] Diopside 53 [4] 1670 [24] 2.8 [6] Salol 73 [1] 315 [25] 2.110-10 [22] Polybutadiene 85 [26] 285 [27] 110-9 [28] Sorbitol 93 [1] 388 [29] 1.110-10 [22] 0.44 [30] Bmim Cl 97 [31] 330 [32] 6.510-10 [31] 0.80 [33] Xylitol 103 [22]a 366 [34] 2.010-10 [22] Propylene carbonate 104 [1] 224 [35] 5.910-10 [22] 4.710-2 [23] Benzophenone 125 [36] 321 [25] 1.110-10 [36] 5.910-3 [37] Poly(ethylene oxide) 139 [38] 340 [39] 2.010-11 [40]
+aCalculated from the strength parameter D given in Ref. [22].
+
+
+2
+Derivation of Eq. (3) of main text (fragility dependence of and at Tm)
+The derivation is done here for ; for the calculations are analogous (see end of section).
+Take the VFT formula, Eq. (1) of the main text:
+Logarithmic version for  using 0 = 10-14 s:
+log10 τ = −14 + 1
+ln10
+DTVF T − TVF
+For T = Tg → (Tg) = 100 s:
+16 = 1
+ln10
+DTVF
+Tg − TVF
+(S1)
+Logarithmic VFT formula at Tm = 3/2 Tg [Eq. (2)] using m:= (Tm):
+log10 τm = −14 + 1
+ln10
+DTVF 3⁄2 Tg − TVF
+With Tg from Eq. (S1) →
+log10 τm = −14 + 1
+ln10
+DTVF
+3⁄2 TVF (1 + D
+16 ln10) − TVF
+= −14 + 1
+ln10
+D
+3⁄2 D
+16 ln10 + 0.5
+= −14 + 1
+ln10
+D
+3⁄2 D + 0.5 16 ln10
+16 ln10
+= −14 + 1
+ln10
+D 16 ln10 3⁄2 D + 8 ln10
+log10 τm = −14 + 16 D
+3⁄2 D + 8 ln10
+Using D = 162 ln10 / (m-16) derived from Eq. (4) in Ref. [1] →
+log10 τm = −14 + 163 ln10
+(m − 16) (3⁄2 162 ln10
+m − 16 + 8 ln10)
+= −14 + 162
+3⁄2 16 + m⁄2 − 8
+log10 τm = 162
+16 + m⁄2 − 14
+Considering that mmin = 16, this is Eq. (3) of the main text for y = .
+For the viscosity, analogous calculations (assuming (Tg) = 1012 Pas and 0 = 10-4 Pas) lead to:
+log10 ηm = 162
+16 + m⁄2 − 4
+y = y0 exp ( DTVF
+T − TVF
+)
+Tg = TVF (1 + D
+16 ln10)
+
+
+3
+Derivation of Eq. (7) of main text (calculation of yimd)
+1. y(T) with and without cooperativity
+With cooperativity: VFT behavior (solid lines in Fig. 2)
+y = y0 exp ( DTVF
+T−TVF) (Eq. (1) in main text) (S2)
+With cooperativity "switched off": dashed Arrhenius-lines in Fig. 2 (see main text):
+y = y0 exp (DTVF
+T ) (Eq. (5) in main text) (S3)
+(y stands for or )
+2. Two simplifying definitions (see Fig. S1):
+l0 := log10 y0
+For y = : usually l0 = -14 For y = : l0 = -4 or -5 (l0 = -4 retains 16 as minimum m, see remark in main text)
+lg := log10[y(Tg)]
+For y = : usually lg = 2 For y = : usually lg = 12
+3. Ideal melting temperature
+The experimental data on expansion coefficient versus Tm in Ref. [41] suggest:
+Tm = m
+16 Timd (Eq. (4) in main text)
+Use more universal expression: Tm = m
+lg−l0 Timd (S4)
+Timd: hypothetical melting temperature with cooperativity "switched off" (see main text).
+yimd ≔ y(Timd) (as defined in main text)
+4. Relation of D and m
+Ref. [1] (assuming lg = 2, l0 = -14): m = 16 + 162 ln10 / D
+More universal version: m = lg - l0 + (lg - l0)2 ln10 / D
+→ D = (lg−l0)2 ln10
+m− lg+l0 (S5)
+FIG. S1. Schematic Arrhenius plot of (T) or (T) visualizing the definitions of lg and l0.
+0
+-14
+-10
+-6
+-2
+2
+log10 [ (s)]
+1/T
+1/Tg
+l0
+lg
+-4
+0
+4
+8
+12
+log10 [ (Pas)]
+
+
+4
+5. T = Tg
+Logarithmic version of Eq. (S2): log10 y = l0 + 1
+ln10
+D TVF T−TVF
+T = Tg → lg = l0 + 1
+ln10
+D TVF Tg −TVF
+(lg − l0) ln10 = DTVF
+Tg−TVF
+(S5) → (lg − l0) ln10 = (lg−l0)2 ln10 TVF
+(m−lg+l0)(Tg −TVF )
+1= (lg−l0) TVF
+(m−lg +l0)(Tg −TVF )
+Tg − TVF = (lg−l0) TVF
+m−lg+l0
+Tg = TVF (1 + (lg−l0) TVF
+m−lg+l0 ) = TVF (m−lg+l0 + lg−l0
+m−lg+l0 ) = TVF ( m
+m−lg+l0)
+→ TVF = Tg (m−lg+l0
+m ) (S6)
+6. T = T imd
+Logarithmic version of Eq. (S3): log10 y = l0 + 1
+ln10
+DTVF T
+T = T imd → log10 yimd = l0 + 1
+ln10
+DTVF Timd
+(S4) → log10 yimd − l0 = 1
+ln10
+D TVF Tm(lg−l0)⁄m
+(S5) → log10 yimd − l0 = 1
+ln10
+(lg−l0)2 ln10 TVF m
+(m−lg+l0) Tm(lg−l0) = (lg−l0) TVF m
+(m−lg+l0) Tm
+(S6) → log10 yimd − l0 = (lg−l0) Tg
+m−lg+l0
+mm (m−lg+l0) Tm
+7. Final results:
+→ log10 yimd = Tg
+Tm (lg − l0) + l0 (S7)
+(Eq. (7) of the main text)
+→ Tg
+Tm = log10 yimd−l0
+lg−l0
+(S8)
+
+
+5
+8. Eq. (S7) with actual values for Tg/Tm, lg, l0
+a) For y = :
+Assumptions: 1. Tg Tm
+⁄ = 2⁄3 (experimentally verified for most materials: 2/3 0.15; see Fig. S2) 2. (Tg) = 100s (lg = 2) (definition) 3. 0 = 10-14s (l0 = -14) (approximately valid, 1-2 decades variation)
+(S7) → log10 τimd = 2⁄3 16 − 14 = −3.33
+b) For y = :
+Assumptions: 1. Tg Tm
+⁄ = 2⁄3
+2. (Tg) = 1012 Pas (lg = 12) 3. 0 = 10-4 Pas (l0 = -4)
+(S7) → log10 ηimd = 2⁄3 16 − 4 = 6.67
+Alternatively: 3. 0 = 10-5 Pas (l0 = -5):
+(S7) → log10 ηimd = 2⁄3 17 − 5 = 6.33
+FIG. S2. Further experimental examples of melting-point enhancement by fragility using (T) data. Symbols: Arrhenius plots of the temperature-dependent relaxation times of (a) polybutadiene [28] and (b) xylitol [22]. Experimental values of Tg and Tm are taken from Refs. [28] and [27] (polybutadiene) and from Refs. [22] and [34] (xylitol). For the meaning of the symbols and lines, see caption of Fig. 3.
+
+
+6
+FIG. S3. Further experimental examples of melting-point enhancement by fragility using (T) data. Symbols: Arrhenius plots of the temperature-dependent viscosities of three network glass formers and a metallic system, namely: (a) albite [6], (b) Na2Si2O5 [17], (c) diopside [6], and (d) Zr46.75Ti8.25Cu7.5Ni10Be27.5 [15]. Experimental values of Tg and Tm are taken from Refs. [6] and [5] (albite), [3] and [16] (Na2Si2O5), [42] and [24] (diopside), and from Ref. [13] (Zr46.75Ti8.25Cu7.5Ni10Be27.5). For the meaning of the lines, spheres, and stars, see caption and discussion of Fig. 3, where an analogous analysis was performed for (T) data (note that for data, the calculated value of log10 ηimd is 6.67).
+References
+[1] R. Böhmer, K. L. Ngai, C. A. Angell, and D. J. Plazek, Nonexponential relaxations in strong and fragile glass formers, J. Chem. Phys. 99, 4201–4209 (1993). [2] L. G. Van Uitert, Relations between melting point, glass transition temperature, and thermal expansion for inorganic crystals and glasses, J. Appl. Phys. 50, 8052–8061 (1979). [3] C. A. Angell, Strong and fragile liquids, in Relaxations in complex systems, edited by K. L. Ngai and G. B. Wright (NRL,Washington, DC, 1985), pp. 3–11. [4] S. Webb and R. Knoche, The glass-transition, structural relaxation and shear viscosity silicate melts, Chemical Geology 128, 165–183 (1996). [5] L. M. Anovitz and J. G. Blencoe, Dry melting of high albite, Am. Mineral. 84, 1830–1842 (1999). [6] A. Sipp, Y. Bottinga, and P. Richet, New high viscosity data for 3D network liquids and new correlations between old parameters, J. Non Cryst. Solids 288, 166–174 (2001). [7] D. Huang and G. B. McKenna, New insights into the fragility dilemma in liquids, J. Chem. Phys. 114, 5621–5630 (2001). [8] C. T. Moynihan and S. Cantor, Viscosity and its temperature dependence in molten BeF2, J. Chem. Phys. 48, 115–119 (1968). [9] A. Napolitano, P. B. Macedo, and E. G. Hawkins, Viscosity and density of boron trioxide, J. Am. Ceram. Soc. 48, 613–616 (1965). [10] S. Sakka and J. D. MacKenzie, Relation between apparent glass transition temperature and liquids temperature for inorganic glasses, J. Non-Cryst. Solids 6, 145–162 (1971). [11] D. W. Henderson and D. G. Ast, Viscosity and crystallization kinetics of As2Se3, J. Non-Cryst. Solids 64, 43–70 (1984).
+
+
+7
+[12] J. Krausser, K. H. Samwer, and A. Zaccone, Interatomic repulsion softness directly controls the fragility of supercooled metallic melts, Proc. Natl. Acad. Sci. U.S.A. 112, 13762–13767 (2015). [13] I. Gallino, J. Schroers, and R. Busch, Kinetic and thermodynamic studies of the fragility of bulk metallic glass forming liquids, J. Appl. Phys. 108, 063501 (2010). [14] A. Masuhr, T. A. Waniuk, R. Busch, and W. L. Johnson, Time scales for viscous flow, atomic transport, and crystallization in the liquid and supercooled liquid states of Zr41.2Ti13.8Cu12.5Ni10.0Be22.5, Phys. Rev. Lett. 82, 2290–2293 (1999). [15] T. Waniuk, J. Schroers, and W. L. Johnson, Timescales of crystallization and viscous flow of the bulk glass-forming Zr-Ti-Ni-CuBe alloys, Phys. Rev. B 67, 184203 (2003). [16] P. Boivin, J. C. Berthelay, Y. Blanc, A. Coulet, and R. Castanet, Determination of temperature and enthalpy of melting of alkali disilicates by differential calorimetric analysis, J. Mater. Sci. 28, 1834–1838 (1993). [17] G. S. Meiling, Crystallization and melting kinetics of sodium disilicate (PhD thesis, Massachusetts Institute of Technology, Cambridge, MA, 1966) (https://dspace.mit.edu/handle/1721.1/89247). [18] I. Gallino, On the fragility of bulk metallic glass forming liquids, Entropy 19, 483 (2017). [19] B. Damaschke and K. Samwer, Thermal expansion measurements of glass-forming alloys in the melt and the undercooled state under microgravity conditions, Appl. Phys. Lett. 75, 2220–2222 (1999). [20] S. C. Glade and W. L. Johnson, Viscous flow of the Zr11Cu47Ti34Ni8 glass forming alloy, J. Appl. Phys. 87, 7249–7251 (2000). [21] R. G. Beaman, Relation between (apparent) 2nd-order transition temperature and melting point, J. Polym. Sci. 9, 470–472 (1952). [22] P. Lunkenheimer, S. Kastner, M. Köhler, and A. Loidl, Temperature development of glassy -relaxation dynamics determined by broadband dielectric spectroscopy, Phys. Rev. E 81, 051504 (2010). [23] P. Lunkenheimer and A. Loidl, Glassy Dynamics: From millihertz to terahertz, in The Scaling of relaxation, edited by F. Kremer and A. Loidl (Springer, Cham, 2018), pp. 23–59. [24] P. Richet and Y. Bottinga, Anorthite, andesine, wollastonite, diopside, cordierite and pyrope: thermodynamics of melting, glass transitions, and properties of the amorphous phases, Earth and Planetary Science Letters 67, 415–432 (1984). [25] A. E. M. Anthony, P. F. Barrett, and B. K. Dunning, Verification of a mechanism for nucleating crystallization of supercooled liquids. Mater, Chem. Phys. 25, 199–205 (1990). [26] E. Rössler, K.-U. Hess, and V. N. Novikov, Universal representation of viscosity in glass forming liquids, J. Non-Cryst. Solids 223, 207–222 (1998). [27] C. M. Roland, P. G. Santangelo, and K. L. Ngai, The application of the energy landscape model to polymers, J. Chem. Phys. 111, 5593–5598 (1999). [28] A. Arbe, D. Richter, J. Colmenero, and B. Farago, Merging of the and relaxations in polybutadiene: A neutron spin echo and dielectric study, Phys. Rev. E 54, 3853–3869 (1996). [29] M. Naoki, K. Ujita, and S. Kashima, Pressure-volume-temperature relations and configurational energy of liquid, crystal, and glasses of D-sorbitol, J. Phys. Chem. 97, 12356–12362 (1993). [30] A. Nakhel, A. Eljazouli, M. Elmorabit, E. Ballouki, J. Fornazero, and J. Huck, La viscosité du maltitol, J. Phys. Condens. Matter 11, 7977–7994 (1999). [31] P. Sippel, P. Lunkenheimer, S. Krohns, E. Thoms, and A. Loidl, Importance of liquid fragility for energy applications of ionic liquids, Sci. Rep. 5, 13922 (2015). [32] K. Nishikawa, S. Wang, H. Katayanagi, S. Hayashi, H. Hamaguchi, Y. Koga, and K. Tozaki, Melting and freezing behaviors of prototype ionic liquids, 1-butyl-3-methylimidazolium bromide and its chloride, studied by using a nano-watt differential scanning calorimeter, J. Phys. Chem. B 111, 4894–4900 (2007). [33] K. R. Seddon, A. Stark, and M. J. Torres, Viscosity and density of 1-alkyl-3-methylimidazolium ionic liquids, ACS Symp. Ser. 819, 34–49 (2002). [34] A. Ø. Madsen, R. Mattson, and S. Larsen, Understanding thermodynamic properties at the molecular level: Multiple temperature charge density study of ribitol and xylitol, J. Phys. Chem. A 115, 7794–7804 (2011). [35] V. N. Novikov and A. P. Sokolov, Role of quantum effects in the glass transition, Phys. Rev. Lett. 110, 065701 (2013). [36] P. Lunkenheimer, L. C. Pardo, M. Köhler, and A. Loidl, Broadband dielectric spectroscopy on benzophenone:  relaxation,  relaxation, and mode coupling theory, Phys. Rev. E 77, 031506 (2008). [37] M. Kerscher, J. H. Jander, J. Cui, M. M. Martin, M. Wolf, P. Preuster, M. H. Rausch, P. Wasserscheid, T. M. Koller, and A. P. Fröba, Viscosity, surface tension, and density of binary mixtures of the liquid organic hydrogen carrier diphenylmethane with benzophenone, Int. J. Hydrogen Energy 47, 15789–15806 (2022). [38] P. Lunkenheimer and A. Loidl, Relaxation dynamics of poly(ethylene oxide), Macromolecules 58, 3547–3553 (2025). [39] M. Schmidt and F. H. J. Maurer, Pressure-volume-temperature properties and free volume parameters of PEO/PMMA blends, J. Polym. Sci. B Polym. Phys. 36, 1061–1080 (1998). [40] C. Porter and R. A. Boyd, A dielectric study of the effects of melting on molecular relaxation in poly(ethylene oxide) and polyoxymethylene, Macromolecules 4, 589–594 (1971). [41] P. Lunkenheimer, K. Samwer, and A. Loidl, Crystal melting influenced by particle cooperativity of the liquid, Phys. Rev. B 110, 134110 (2024). [42] R. A. Lange, A revised model for the density and thermal expansivity of K2O-Na2O-CaO-MgO-Al2O3-SiO2 liquids from 700 to 1900 K: extension to crustal magmatic temperatures, Contrib. Mineral Petrol 130, 1–11 (1997).
